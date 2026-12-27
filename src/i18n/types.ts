@@ -9,6 +9,7 @@ export interface EnquiryCategoryOption {
   value:
     | 'football-representation'
     | 'sporting-investment'
+    | 'transport-real-estate'
     | 'business-partnership'
     | 'institutional-cooperation'
     | 'media-enquiry'
@@ -68,6 +69,10 @@ export interface SiteDictionary {
       jurisdictionValue: string;
       entitiesLabel: string;
       entitiesValue: string;
+      founderOneName: string;
+      founderOneRole: string;
+      founderTwoName: string;
+      founderTwoRole: string;
     };
     executiveIntro: {
       sectionLabel: string;
@@ -75,6 +80,10 @@ export interface SiteDictionary {
       paragraph1: string;
       paragraph2: string;
       action: string;
+      founderOneCaption: string;
+      founderOneSubcaption: string;
+      founderTwoCaption: string;
+      founderTwoSubcaption: string;
     };
     companiesOverview: {
       sectionLabel: string;
@@ -87,6 +96,13 @@ export interface SiteDictionary {
         action: string;
       };
       kouankan: {
+        name: string;
+        category: string;
+        copy: string;
+        supportingTopics: string[];
+        action: string;
+      };
+      banajou: {
         name: string;
         category: string;
         copy: string;
@@ -146,6 +162,8 @@ export interface SiteDictionary {
     paragraph3: string;
     signOffLabel: string;
     name: string;
+    founderOneCaption: string;
+    founderTwoCaption: string;
     role: string;
     jurisdiction: string;
     ctaLabel: string;
@@ -175,8 +193,12 @@ export interface SiteDictionary {
     title: string;
     subtitle: string;
     openingCopy: string;
+    partnershipStoryHeading: string;
+    partnershipStoryCopy: string;
     portraitCaption: string;
     portraitNote: string;
+    founderTwoCaption: string;
+    founderTwoNote: string;
     footballSection: {
       label: string;
       heading: string;
@@ -184,6 +206,12 @@ export interface SiteDictionary {
       highlights: string[];
     };
     investmentSection: {
+      label: string;
+      heading: string;
+      copy: string;
+      highlights: string[];
+    };
+    banajouSection: {
       label: string;
       heading: string;
       copy: string;
@@ -230,6 +258,19 @@ export interface SiteDictionary {
       categoryParam: EnquiryCategoryOption['value'];
     };
     kouankan: {
+      label: string;
+      name: string;
+      category: string;
+      heading: string;
+      copy: string;
+      blocks: Array<{
+        title: string;
+        description: string;
+      }>;
+      action: string;
+      categoryParam: EnquiryCategoryOption['value'];
+    };
+    banajou: {
       label: string;
       name: string;
       category: string;

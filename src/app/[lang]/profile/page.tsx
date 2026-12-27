@@ -63,42 +63,111 @@ export default async function ProfilePage({
               >
                 {p.subtitle}
               </p>
-              <p className="body-copy" style={{ marginBottom: '2.25rem' }}>
+              <p className="body-copy" style={{ marginBottom: '1.75rem' }}>
                 {p.openingCopy}
               </p>
 
-              <div style={{ paddingTop: '0.5rem' }}>
+              <div
+                style={{
+                  backgroundColor: 'var(--color-bg-secondary)',
+                  borderLeft: '3px solid var(--color-accent)',
+                  padding: '1.25rem 1.5rem',
+                  marginBottom: '2rem',
+                }}
+              >
+                <h2
+                  className="card-heading"
+                  style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-primary)' }}
+                >
+                  {p.partnershipStoryHeading}
+                </h2>
+                <p className="body-copy" style={{ fontSize: '0.98rem' }}>
+                  {p.partnershipStoryCopy}
+                </p>
+              </div>
+
+              <div style={{ paddingTop: '0.25rem' }}>
                 <SignatureLogo
                   variant="forest"
                   className="brand-signature-svg"
-                  ariaLabel="Ibrahima Traore"
+                  ariaLabel={p.title}
                 />
               </div>
             </div>
 
-            {/* Official Executive Portrait */}
-            <aside aria-label={p.portraitCaption}>
-              <ExecutivePortraitCard
-                src={SITE_CONFIG.portraits.officeStanding}
-                alt={p.portraitCaption}
-                caption={p.portraitCaption}
-                subcaption={p.portraitNote}
-                aspectRatio="4 / 4.5"
-              />
+            {/* Dual Co-Founder Executive Portraits */}
+            <aside aria-label={`${p.portraitCaption} · ${p.founderTwoCaption}`}>
+              <div className="dual-portrait-pair">
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.officeStanding}
+                  alt={p.portraitCaption}
+                  caption={p.portraitCaption}
+                  subcaption={p.portraitNote}
+                  aspectRatio="4 / 4.5"
+                />
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.ahmedPortrait}
+                  alt={p.founderTwoCaption}
+                  caption={p.founderTwoCaption}
+                  subcaption={p.founderTwoNote}
+                  aspectRatio="4 / 4.5"
+                />
+              </div>
             </aside>
           </div>
         </div>
       </section>
 
-      {/* TWO EDITORIAL SECTIONS: FOOTBALL REPRESENTATION & INVESTMENT ACTIVITIES */}
+      {/* THREE CO-OWNED PILLARS: TRANSPORT & REAL ESTATE · FOOTBALL · INVESTMENT */}
       <section className="section section-sage">
         <div className="container">
-          <div className="two-panel-grid" style={{ marginTop: 0 }}>
-            {/* Editorial Section 1: Football Representation */}
+          <div className="three-column-grid" style={{ marginTop: 0 }}>
+            {/* Editorial Pillar 1: Banajou Kounka Transport & Immobilier */}
+            <article className="editorial-panel">
+              <div>
+                <span className="eyebrow">{p.banajouSection.label}</span>
+                <h2 className="section-heading" style={{ fontSize: 'clamp(1.65rem, 2.2vw, 2.15rem)', marginBottom: '1.25rem' }}>
+                  {p.banajouSection.heading}
+                </h2>
+                <p className="body-copy" style={{ marginBottom: '1.75rem' }}>
+                  {p.banajouSection.copy}
+                </p>
+                <ul
+                  style={{
+                    listStyle: 'none',
+                    borderTop: '1px solid var(--color-rule-light)',
+                    paddingTop: '1.25rem',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '0.75rem',
+                  }}
+                >
+                  {p.banajouSection.highlights.map((item) => (
+                    <li
+                      key={item}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'baseline',
+                        gap: '0.75rem',
+                        fontSize: '0.96rem',
+                        color: 'var(--color-text-main)',
+                      }}
+                    >
+                      <span style={{ color: 'var(--color-accent)', fontWeight: 700 }} aria-hidden="true">
+                        —
+                      </span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+
+            {/* Editorial Pillar 2: Football Representation */}
             <article className="editorial-panel">
               <div>
                 <span className="eyebrow">{p.footballSection.label}</span>
-                <h2 className="section-heading" style={{ marginBottom: '1.25rem' }}>
+                <h2 className="section-heading" style={{ fontSize: 'clamp(1.65rem, 2.2vw, 2.15rem)', marginBottom: '1.25rem' }}>
                   {p.footballSection.heading}
                 </h2>
                 <p className="body-copy" style={{ marginBottom: '1.75rem' }}>
@@ -121,7 +190,7 @@ export default async function ProfilePage({
                         display: 'flex',
                         alignItems: 'baseline',
                         gap: '0.75rem',
-                        fontSize: '0.98rem',
+                        fontSize: '0.96rem',
                         color: 'var(--color-text-main)',
                       }}
                     >
@@ -135,11 +204,11 @@ export default async function ProfilePage({
               </div>
             </article>
 
-            {/* Editorial Section 2: Investment Activities */}
+            {/* Editorial Pillar 3: Investment Activities */}
             <article className="editorial-panel">
               <div>
                 <span className="eyebrow">{p.investmentSection.label}</span>
-                <h2 className="section-heading" style={{ marginBottom: '1.25rem' }}>
+                <h2 className="section-heading" style={{ fontSize: 'clamp(1.65rem, 2.2vw, 2.15rem)', marginBottom: '1.25rem' }}>
                   {p.investmentSection.heading}
                 </h2>
                 <p className="body-copy" style={{ marginBottom: '1.75rem' }}>
@@ -162,7 +231,7 @@ export default async function ProfilePage({
                         display: 'flex',
                         alignItems: 'baseline',
                         gap: '0.75rem',
-                        fontSize: '0.98rem',
+                        fontSize: '0.96rem',
                         color: 'var(--color-text-main)',
                       }}
                     >
@@ -179,7 +248,7 @@ export default async function ProfilePage({
         </div>
       </section>
 
-      {/* A MESSAGE FROM THE CEO */}
+      {/* A MESSAGE FROM THE CO-CEOs */}
       <CeoMessageSection locale={lang} dict={dict} sectionTheme="ivory" />
 
       {/* LEADERSHIP SUMMARY TABLE & EXECUTIVE PORTRAIT STUDY */}
@@ -226,18 +295,18 @@ export default async function ProfilePage({
           <div className="two-panel-grid" style={{ marginTop: 0 }}>
             <ExecutivePortraitCard
               src={SITE_CONFIG.portraits.deskWide}
-              alt="Ibrahima Traore — Executive Office, Sport World Africa & Kouankan IV SL"
-              caption="Sport World Africa"
-              subcaption={p.footballSection.heading}
+              alt="Ibrahima Traoré — Co-Founder & Co-CEO (Sport World Africa · Kouankan IV SL · Banajou Kounka)"
+              caption="Ibrahima Traoré"
+              subcaption={`${p.footballSection.heading} · ${p.investmentSection.heading}`}
               aspectRatio="16 / 10.5"
             />
             <ExecutivePortraitCard
-              src={SITE_CONFIG.portraits.officeWide}
-              alt="Ibrahima Traore — CEO of Kouankan IV SL and Sport World Africa"
-              caption="Kouankan IV SL"
-              subcaption={p.investmentSection.heading}
+              src={SITE_CONFIG.portraits.ahmedOfficeWide}
+              alt="Ahmed Diabaté — Co-Founder & Co-CEO (Banajou Kounka Transport & Immobilier · Sport World Africa · Kouankan IV SL)"
+              caption="Ahmed Diabaté"
+              subcaption={p.banajouSection.heading}
               aspectRatio="16 / 10.5"
-              objectPosition="right top"
+              objectPosition="center top"
             />
           </div>
         </div>

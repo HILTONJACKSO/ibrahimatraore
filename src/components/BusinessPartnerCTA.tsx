@@ -148,13 +148,14 @@ export function BusinessPartnerCTA({
                     {cta.confidentialityBadge}
                   </span>
                   <p className="partner-cta-entities">
-                    Sport World Africa · Kouankan IV SL
+                    Sport World Africa · Kouankan IV SL · Banajou Kounka Transport &amp; Immobilier
                   </p>
                 </div>
                 <SignatureLogo
                   variant="ivory"
                   className="partner-cta-signature"
-                  ariaLabel="Ibrahima Traore"
+                  ariaLabel={dict.ceoMessage.name}
+                  compact
                 />
               </div>
             </div>

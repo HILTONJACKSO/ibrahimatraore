@@ -128,6 +128,10 @@ export default async function HomePage({
                 jurisdictionValue={hero.jurisdictionValue}
                 entitiesLabel={hero.entitiesLabel}
                 entitiesValue={hero.entitiesValue}
+                founderOneName={hero.founderOneName}
+                founderOneRole={hero.founderOneRole}
+                founderTwoName={hero.founderTwoName}
+                founderTwoRole={hero.founderTwoRole}
                 ariaLabel={dict.a11y.portraitPlaceholderLabel}
               />
             </div>
@@ -135,7 +139,7 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* 2. EXECUTIVE INTRODUCTION (01 / PROFILE) */}
+      {/* 2. EXECUTIVE INTRODUCTION (01 / JOINT LEADERSHIP) */}
       <section className="section section-sage">
         <div className="container">
           <div className="editorial-media-split">
@@ -154,7 +158,7 @@ export default async function HomePage({
                 <SignatureLogo
                   variant="forest"
                   className="brand-signature-svg"
-                  ariaLabel="Ibrahima Traore"
+                  ariaLabel={dict.a11y.homeSignatureLabel}
                 />
                 <Link
                   href={getLocalizedPath(lang, 'profile')}
@@ -166,27 +170,87 @@ export default async function HomePage({
               </div>
             </div>
 
-            <div className="editorial-media-col">
-              <ExecutivePortraitCard
-                src={SITE_CONFIG.portraits.officeStanding}
-                alt={`${dict.profile.portraitCaption} — Sport World Africa & Kouankan IV SL`}
-                caption={dict.profile.portraitCaption}
-                subcaption={dict.profile.portraitNote}
-                aspectRatio="4 / 4.4"
-              />
+            <div className="editorial-media-col-wide">
+              <div className="dual-portrait-pair">
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.officeStanding}
+                  alt={`${executiveIntro.founderOneCaption} — ${executiveIntro.founderOneSubcaption}`}
+                  caption={executiveIntro.founderOneCaption}
+                  subcaption={executiveIntro.founderOneSubcaption}
+                  aspectRatio="4 / 4.4"
+                />
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.ahmedPortrait}
+                  alt={`${executiveIntro.founderTwoCaption} — ${executiveIntro.founderTwoSubcaption}`}
+                  caption={executiveIntro.founderTwoCaption}
+                  subcaption={executiveIntro.founderTwoSubcaption}
+                  aspectRatio="4 / 4.4"
+                />
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 3. COMPANIES OVERVIEW (02 / COMPANIES) */}
+      {/* 3. COMPANIES OVERVIEW (02 / CO-OWNED ENTERPRISES) */}
       <section className="section section-ivory">
         <div className="container">
           <span className="eyebrow">{companiesOverview.sectionLabel}</span>
           <h2 className="section-heading">{companiesOverview.heading}</h2>
 
-          <div className="two-panel-grid">
-            {/* Panel 1: Sport World Africa */}
+          <div className="three-column-grid">
+            {/* Panel 1: Banajou Kounka Transport & Immobilier */}
+            <article className="editorial-panel">
+              <div>
+                <div className="panel-image-frame">
+                  <picture>
+                    <source
+                      srcSet={SITE_CONFIG.contextImages.banajouTransportImmobilier.replace(
+                        /\.jpg$/i,
+                        '.webp'
+                      )}
+                      type="image/webp"
+                    />
+                    <img
+                      src={SITE_CONFIG.contextImages.banajouTransportImmobilier}
+                      alt={`${companiesOverview.banajou.name} — ${companiesOverview.banajou.category}`}
+                      loading="lazy"
+                    />
+                  </picture>
+                </div>
+
+                <span className="panel-category">
+                  {companiesOverview.banajou.category}
+                </span>
+                <h3
+                  className="card-heading"
+                  style={{ fontSize: 'clamp(1.45rem, 2vw, 1.85rem)', marginBottom: '1rem' }}
+                >
+                  {companiesOverview.banajou.name}
+                </h3>
+                <p className="body-copy">{companiesOverview.banajou.copy}</p>
+
+                <ul className="topic-pills" aria-label={companiesOverview.banajou.category}>
+                  {companiesOverview.banajou.supportingTopics.map((topic) => (
+                    <li key={topic} className="topic-pill">
+                      {topic}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div>
+                <Link
+                  href={`${getLocalizedPath(lang, 'companies')}#banajou-kounka`}
+                  className="editorial-link"
+                >
+                  <span>{companiesOverview.banajou.action}</span>
+                  <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </article>
+
+            {/* Panel 2: Sport World Africa */}
             <article className="editorial-panel">
               <div>
                 <div className="panel-image-frame">
@@ -208,7 +272,7 @@ export default async function HomePage({
                 </span>
                 <h3
                   className="card-heading"
-                  style={{ fontSize: 'clamp(1.65rem, 2.4vw, 2.25rem)', marginBottom: '1rem' }}
+                  style={{ fontSize: 'clamp(1.45rem, 2vw, 1.85rem)', marginBottom: '1rem' }}
                 >
                   {companiesOverview.sportWorldAfrica.name}
                 </h3>
@@ -234,7 +298,7 @@ export default async function HomePage({
               </div>
             </article>
 
-            {/* Panel 2: Kouankan IV SL */}
+            {/* Panel 3: Kouankan IV SL */}
             <article className="editorial-panel">
               <div>
                 <div className="panel-image-frame">
@@ -256,7 +320,7 @@ export default async function HomePage({
                 </span>
                 <h3
                   className="card-heading"
-                  style={{ fontSize: 'clamp(1.65rem, 2.4vw, 2.25rem)', marginBottom: '1rem' }}
+                  style={{ fontSize: 'clamp(1.45rem, 2vw, 1.85rem)', marginBottom: '1rem' }}
                 >
                   {companiesOverview.kouankan.name}
                 </h3>
@@ -300,7 +364,7 @@ export default async function HomePage({
             <div className="editorial-media-col-wide">
               <ExecutivePortraitCard
                 src={SITE_CONFIG.contextImages.spainCorridor}
-                alt={`${geographicFocus.heading} — Sport World Africa & Kouankan IV SL`}
+                alt={`${geographicFocus.heading} — Sport World Africa, Kouankan IV SL & Banajou Kounka Transport & Immobilier`}
                 aspectRatio="16 / 10"
               />
             </div>
@@ -395,12 +459,21 @@ export default async function HomePage({
               <p className="lead-copy">{operatingPrinciples.copy}</p>
             </div>
 
-            <div className="editorial-media-col">
-              <ExecutivePortraitCard
-                src={SITE_CONFIG.portraits.leadership}
-                alt="Ibrahima Traore — Executive Leadership across Sport World Africa and Kouankan IV SL"
-                aspectRatio="4 / 4.2"
-              />
+            <div className="editorial-media-col-wide">
+              <div className="dual-portrait-pair">
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.leadership}
+                  alt="Ibrahima Traoré — Co-Founder & Co-CEO across Sport World Africa, Kouankan IV SL & Banajou Kounka"
+                  caption={executiveIntro.founderOneCaption}
+                  aspectRatio="4 / 4.3"
+                />
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.ahmedOfficeWide}
+                  alt="Ahmed Diabaté — Co-Founder & Co-CEO across Banajou Kounka Transport & Immobilier, Sport World Africa & Kouankan IV SL"
+                  caption={executiveIntro.founderTwoCaption}
+                  aspectRatio="4 / 4.3"
+                />
+              </div>
             </div>
           </div>
 

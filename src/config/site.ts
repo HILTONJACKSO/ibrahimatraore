@@ -3,8 +3,9 @@ export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'en';
 
 export const SITE_CONFIG = {
-  name: 'Ibrahima Traore',
-  brandTitle: 'Ibrahima Traore | CEO of Sport World Africa & Kouankan IV SL',
+  name: 'Ibrahima Traoré & Ahmed Diabaté',
+  brandTitle:
+    'Ibrahima Traoré & Ahmed Diabaté | Co-CEOs of Sport World Africa, Kouankan IV SL & Banajou Kounka Transport & Immobilier',
   siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || 'https://ibrahimatraore.net').replace(/\/+$/, ''),
   enforceHttps: process.env.NEXT_PUBLIC_ENFORCE_HTTPS === 'true',
   preferredHost: process.env.NEXT_PUBLIC_PREFERRED_HOST || 'ibrahimatraore.net',
@@ -22,16 +23,35 @@ export const SITE_CONFIG = {
     portraitPath:
       process.env.NEXT_PUBLIC_PORTRAIT_PATH || '/images/ibrahima-traore-desk-portrait.jpg',
   },
+  coFounders: [
+    {
+      name: 'Ibrahima Traoré',
+      plainName: 'Ibrahima Traore',
+      role: 'Co-Founder & CEO',
+      linkedin: 'https://www.linkedin.com/in/ibrahima-traore-878179449',
+    },
+    {
+      name: 'Ahmed Diabaté',
+      plainName: 'Ahmed Diabate',
+      role: 'Co-Founder & CEO',
+      linkedin: '',
+    },
+  ],
   portraits: {
     heroDesk: '/images/ibrahima-traore-desk-portrait.jpg',
     deskWide: '/images/ibrahima-traore-desk.jpg',
     officeStanding: '/images/ibrahima-traore-office-portrait.jpg',
     officeWide: '/images/ibrahima-traore-office.jpg',
     leadership: '/images/ibrahima-traore-leadership.jpg',
+    ahmedHeroDesk: '/images/ahmed-diabate-desk-portrait.jpg',
+    ahmedDeskWide: '/images/ahmed-diabate-desk.jpg',
+    ahmedPortrait: '/images/ahmed-diabate-portrait.jpg',
+    ahmedOfficeWide: '/images/ahmed-diabate-office.jpg',
   },
   contextImages: {
     sportWorldAfrica: '/images/context-sport-world-africa.jpg',
     kouankanBoardroom: '/images/context-kouankan-boardroom.jpg',
+    banajouTransportImmobilier: '/images/context-banajou-transport-immobilier.jpg',
     spainCorridor: '/images/context-spain-corridor.jpg',
     partnershipsLounge: '/images/context-partnerships-lounge.jpg',
   },
@@ -40,15 +60,24 @@ export const SITE_CONFIG = {
       name: 'Sport World Africa',
       legalCountry: 'ES',
       registrationLocation: 'Spain',
-      role: 'CEO',
-      focus: 'Football representation, talent identification, and European club opportunities, particularly in Spain.',
+      role: 'Co-Founders & Co-CEOs (Ibrahima Traoré & Ahmed Diabaté)',
+      focus:
+        'Football representation, talent identification, and European club opportunities, particularly in Spain.',
     },
     {
       name: 'Kouankan IV SL',
       legalCountry: 'ES',
       registrationLocation: 'Spain',
-      role: 'CEO',
-      focus: 'Sporting investment and other investment activities.',
+      role: 'Co-Founders & Co-CEOs (Ibrahima Traoré & Ahmed Diabaté)',
+      focus: 'Sporting investment and diversified commercial investment activities.',
+    },
+    {
+      name: 'Banajou Kounka Transport & Immobilier',
+      legalCountry: 'US / GN',
+      registrationLocation: 'USA & Guinea',
+      role: 'Co-Founders & Co-CEOs (Ibrahima Traoré & Ahmed Diabaté)',
+      focus:
+        'Cross-border transport, commercial fleet logistics, real estate development, and property investment across the USA and Guinea.',
     },
   ],
   colors: {

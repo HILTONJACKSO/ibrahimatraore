@@ -15,14 +15,15 @@ export const es: SiteDictionary = {
     openMenu: 'Abrir menú de navegación',
     closeMenu: 'Cerrar menú de navegación',
     breadcrumbLabel: 'Ruta de navegación',
-    homeSignatureLabel: 'Ibrahima Traore — Inicio',
+    homeSignatureLabel: 'Ibrahima Traoré & Ahmed Diabaté — Inicio',
     requiredFieldIndicator: 'Campo obligatorio',
-    portraitPlaceholderLabel: 'Monograma ejecutivo y marco arquitectónico reservados para el retrato oficial',
+    portraitPlaceholderLabel:
+      'Retratos oficiales de los cofundadores y co-CEOs Ibrahima Traoré y Ahmed Diabaté',
   },
 
   nav: {
     home: 'Inicio',
-    profile: 'Perfil',
+    profile: 'Dirección',
     companies: 'Empresas',
     partnerships: 'Colaboraciones',
     contact: 'Contacto',
@@ -31,447 +32,538 @@ export const es: SiteDictionary = {
 
   meta: {
     home: {
-      title: 'Ibrahima Traore | CEO de Sport World Africa y Kouankan IV SL',
+      title:
+        'Ibrahima Traoré & Ahmed Diabaté | Co-CEOs de Sport World Africa, Kouankan IV SL y Banajou Kounka Transport & Immobilier',
       description:
-        'Explore el perfil profesional de Ibrahima Traore, CEO de Sport World Africa y Kouankan IV SL, con actividad en la representación de futbolistas y la inversión.',
+        'Plataforma ejecutiva oficial de los cofundadores y co-CEOs Ibrahima Traoré y Ahmed Diabaté, copropietarios de Sport World Africa, Kouankan IV SL (España) y Banajou Kounka Transport & Immobilier (EE. UU. y Guinea).',
     },
     profile: {
-      title: 'Perfil Ejecutivo — Ibrahima Traore | Sport World Africa y Kouankan IV SL',
+      title:
+        'Perfil Ejecutivo Conjunto — Ibrahima Traoré & Ahmed Diabaté | Cofundadores y CEOs',
       description:
-        'Conozca la trayectoria y actividad de Ibrahima Traore, CEO de Sport World Africa y Kouankan IV SL, dos sociedades registradas en España.',
+        'Conozca a los socios y co-CEOs Ibrahima Traoré y Ahmed Diabaté, liderando representación futbolística, inversión, transporte logístico e inmobiliaria entre España, EE. UU. y Guinea.',
     },
     companies: {
-      title: 'Empresas y Áreas de Actividad — Sport World Africa y Kouankan IV SL | Ibrahima Traore',
+      title:
+        'Empresas del Grupo — Sport World Africa, Kouankan IV SL y Banajou Kounka Transport & Immobilier | Ibrahima Traoré & Ahmed Diabaté',
       description:
-        'Conozca Sport World Africa (representación de futbolistas y oportunidades en clubes europeos) y Kouankan IV SL (inversión deportiva y empresarial), dirigidas por Ibrahima Traore.',
+        'Explore las tres sociedades fundadas y codirigidas por Ibrahima Traoré y Ahmed Diabaté entre España, Estados Unidos y Guinea.',
     },
     partnerships: {
-      title: 'Colaboraciones y Relaciones Profesionales | Ibrahima Traore',
+      title:
+        'Colaboraciones y Proyectos Internacionales | Ibrahima Traoré & Ahmed Diabaté',
       description:
-        'Inicie una conversación profesional con Ibrahima Traore: clubes de fútbol, inversores, socios empresariales y representantes institucionales.',
+        'Colabore con Ibrahima Traoré y Ahmed Diabaté en clubes europeos de fútbol, inversión estratégica, transporte y desarrollos inmobiliarios entre EE. UU. y Guinea.',
     },
     contact: {
-      title: 'Contactar con Ibrahima Traore | Sport World Africa y Kouankan IV SL',
+      title:
+        'Contactar con Ibrahima Traoré & Ahmed Diabaté | Oficina Ejecutiva',
       description:
-        'Inicie una conversación profesional con Ibrahima Traore, CEO de Sport World Africa y Kouankan IV SL, sobre representación de futbolistas, inversión o colaboraciones.',
+        'Comuníquese directamente con los co-CEOs Ibrahima Traoré y Ahmed Diabaté sobre Sport World Africa, Kouankan IV SL y Banajou Kounka Transport & Immobilier.',
     },
     privacy: {
-      title: 'Privacidad y Tratamiento de Consultas | Ibrahima Traore',
+      title:
+        'Privacidad y Tratamiento de Consultas | Ibrahima Traoré & Ahmed Diabaté',
       description:
-        'Información sobre el tratamiento de las consultas profesionales enviadas a través del sitio web oficial de Ibrahima Traore.',
+        'Información sobre el tratamiento de las consultas profesionales enviadas a través del sitio web oficial de Ibrahima Traoré y Ahmed Diabaté.',
     },
     notFound: {
-      title: 'Página no encontrada | Ibrahima Traore',
-      description: 'La página solicitada no se ha encontrado en el sitio web oficial de Ibrahima Traore.',
+      title: 'Página no encontrada | Ibrahima Traoré & Ahmed Diabaté',
+      description:
+        'La página solicitada no se ha encontrado en el sitio web ejecutivo de Ibrahima Traoré y Ahmed Diabaté.',
     },
   },
 
   home: {
     hero: {
-      eyebrow: 'FÚTBOL · INVERSIÓN · NEGOCIOS',
-      h1: 'Ibrahima Traore',
-      role: 'CEO, Sport World Africa y Kouankan IV SL',
+      eyebrow: 'FÚTBOL · INVERSIÓN · TRANSPORTE E INMOBILIARIA',
+      h1: 'Ibrahima Traoré & Ahmed Diabaté',
+      role: 'Cofundadores y Co-CEOs · Sport World Africa · Kouankan IV SL · Banajou Kounka Transport & Immobilier',
       introduction:
-        'En la intersección de la representación de futbolistas, la inversión deportiva y los negocios.',
+        'Dos socios empresariales construyendo un grupo internacional integrado entre fútbol europeo, inversión estratégica, logística de transporte y desarrollo inmobiliario.',
       supportingParagraph:
-        'A través de dos sociedades registradas en España, la labor de Ibrahima Traore abarca oportunidades en el fútbol europeo y actividades de inversión tanto en el ámbito deportivo como en otros intereses empresariales.',
+        'Como copropietarios y co-CEOs en partes iguales, Ibrahima Traoré y Ahmed Diabaté dirigen Sport World Africa y Kouankan IV SL en España junto con Banajou Kounka Transport & Immobilier entre Estados Unidos y Guinea.',
       primaryAction: 'Explorar sus empresas',
-      secondaryAction: 'Leer su perfil',
-      jurisdictionLabel: 'Registro societario',
-      jurisdictionValue: 'España',
-      entitiesLabel: 'Dirección ejecutiva',
-      entitiesValue: 'Sport World Africa · Kouankan IV SL',
+      secondaryAction: 'Liderazgo conjunto',
+      jurisdictionLabel: 'Jurisdicciones activas',
+      jurisdictionValue: 'España · EE. UU. · Guinea',
+      entitiesLabel: 'Grupo compartido',
+      entitiesValue: 'Sport World Africa · Kouankan IV SL · Banajou Kounka',
+      founderOneName: 'Ibrahima Traoré',
+      founderOneRole: 'Cofundador y CEO',
+      founderTwoName: 'Ahmed Diabaté',
+      founderTwoRole: 'Cofundador y CEO',
     },
     executiveIntro: {
-      sectionLabel: '01 / PERFIL',
-      heading: 'Liderazgo en el fútbol y los negocios.',
+      sectionLabel: '01 / DIRECCIÓN CONJUNTA',
+      heading: 'Dos CEOs. Propiedad compartida. Una visión internacional.',
       paragraph1:
-        'Ibrahima Traore es el CEO de Sport World Africa y Kouankan IV SL. Su labor reúne dos ámbitos diferenciados: la representación de futbolistas y la inversión.',
+        'Ibrahima Traoré y Ahmed Diabaté han edificado su grupo empresarial mano a mano, combinando liderazgo complementario en representación futbolística, inversión de capital, transporte comercial y desarrollo inmobiliario.',
       paragraph2:
-        'A través de Sport World Africa, trabaja con talento futbolístico y oportunidades vinculadas a clubes europeos, especialmente en España. A través de Kouankan IV SL, su actividad se extiende a la inversión deportiva y a otras actividades de inversión.',
-      action: 'Descubrir su labor',
+        'Como copropietarios de Sport World Africa, Kouankan IV SL y Banajou Kounka Transport & Immobilier, su alianza conecta África Occidental, Europa y Norteamérica con ejecución disciplinada y resultados tangibles.',
+      action: 'Descubrir su historia conjunta',
+      founderOneCaption: 'Ibrahima Traoré',
+      founderOneSubcaption: 'Cofundador y Co-CEO · España · EE. UU. · Guinea',
+      founderTwoCaption: 'Ahmed Diabaté',
+      founderTwoSubcaption: 'Cofundador y Co-CEO · Banajou Kounka Transport & Immobilier',
     },
     companiesOverview: {
-      sectionLabel: '02 / EMPRESAS',
-      heading: 'Dos empresas. Ámbitos de actuación diferenciados.',
+      sectionLabel: '02 / EMPRESAS DEL GRUPO',
+      heading: 'Tres empresas creadas juntos. Ejecución de alto impacto.',
       sportWorldAfrica: {
         name: 'Sport World Africa',
-        category: 'Representación de futbolistas',
-        copy: 'Sport World Africa se centra en identificar talento futbolístico y ayudar a los jugadores a explorar oportunidades en clubes de Europa. Su actividad gira en torno a la representación de futbolistas y el acceso al fútbol europeo, especialmente en España.',
+        category: 'Representación de futbolistas · España',
+        copy: 'Codirigida y coparticipada en España, Sport World Africa identifica talento futbolístico de alto nivel y construye oportunidades reales en clubes profesionales de Europa.',
         supportingTopics: [
           'Identificación de talento',
           'Representación de jugadores',
-          'Oportunidades en clubes europeos',
+          'Clubes europeos y España',
         ],
         action: 'Explorar Sport World Africa',
       },
       kouankan: {
         name: 'Kouankan IV SL',
-        category: 'Inversión deportiva y empresarial',
-        copy: 'Kouankan IV SL se centra en la inversión deportiva y otras actividades de inversión. Representa la vertiente inversora de los intereses empresariales de Ibrahima Traore.',
+        category: 'Inversión deportiva y empresarial · España',
+        copy: 'Registrada en España bajo copropiedad de ambos directivos, Kouankan IV SL canaliza inversiones hacia proyectos deportivos, activos corporativos e iniciativas empresariales de largo plazo.',
         supportingTopics: [
           'Inversión deportiva',
-          'Intereses empresariales',
-          'Posibles colaboraciones',
+          'Proyectos empresariales',
+          'Coinversión internacional',
         ],
         action: 'Explorar Kouankan IV SL',
       },
+      banajou: {
+        name: 'Banajou Kounka Transport & Immobilier',
+        category: 'Transporte, Logística e Inmobiliaria · EE. UU. y Guinea',
+        copy: 'Cofundada entre Estados Unidos y Guinea, Banajou Kounka Transport & Immobilier presta servicios fiables de transporte y logística junto con promociones inmobiliarias residenciales y comerciales.',
+        supportingTopics: [
+          'Flotas y logística comercial',
+          'Promoción inmobiliaria',
+          'Operaciones EE. UU. – Guinea',
+        ],
+        action: 'Explorar Banajou Kounka',
+      },
     },
     brandStatement: {
-      line1: 'El deporte abre puertas.',
-      line2: 'Los negocios crean conexiones.',
+      line1: 'Creado por dos socios.',
+      line2: 'En expansión en tres continentes.',
       supportingCopy:
-        'Una presencia profesional para conversaciones en torno al fútbol, la inversión y la empresa.',
+        'Ibrahima Traoré y Ahmed Diabaté unen deporte, capital, movilidad e inmobiliaria bajo una dirección ejecutiva compartida.',
     },
     geographicFocus: {
-      sectionLabel: 'ESPAÑA · EUROPA · ÁFRICA',
-      heading: 'Con base societaria en España. Conectado con Europa y África.',
-      copy: 'Operar a través de dos sociedades registradas en España proporciona una base corporativa europea clara tanto para la representación de futbolistas como para las conversaciones de inversión.',
+      sectionLabel: 'ESPAÑA · EE. UU. · GUINEA · EUROPA',
+      heading: 'Conectando España, Estados Unidos y Guinea.',
+      copy: 'Operar conjuntamente sociedades activas en Europa, Norteamérica y África Occidental brinda a nuestros socios una plataforma sólida para el deporte, la propiedad inmobiliaria, la logística y el capital.',
       regions: [
         {
-          tag: 'BASE SOCIETARIA Y DEPORTIVA',
-          title: 'España',
+          tag: 'DEPORTE E INVERSIÓN EN EUROPA',
+          title: 'España y Europa',
           description:
-            'Tanto Sport World Africa como Kouankan IV SL están registradas en España, situando la actividad ejecutiva de Ibrahima Traore en uno de los principales entornos futbolísticos y empresariales de Europa.',
+            'Sport World Africa y Kouankan IV SL consolidan la base europea de los socios en España, impulsando la representación futbolística y las inversiones estructuradas.',
         },
         {
-          tag: 'PROYECCIÓN EN CLUBES',
-          title: 'Fútbol europeo',
+          tag: 'OPERACIONES EN NORTEAMÉRICA',
+          title: 'Estados Unidos (EE. UU.)',
           description:
-            'A través de Sport World Africa, la identificación de talento y la representación de jugadores se centran en conectar futbolistas con oportunidades profesionales en clubes de España y otras ligas europeas.',
+            'Banajou Kounka Transport & Immobilier mantiene operaciones transatlánticas desde Estados Unidos, enlazando capital, logística de equipamiento y estándares inmobiliarios internacionales.',
         },
         {
-          tag: 'HORIZONTE DE TALENTO E INVERSIÓN',
-          title: 'Perspectiva internacional',
+          tag: 'MOTOR DE CRECIMIENTO EN ÁFRICA',
+          title: 'Guinea y África',
           description:
-            'Conexión del talento futbolístico internacional con los estándares de los clubes europeos, junto con el desarrollo de intereses de inversión deportiva y empresarial mediante Kouankan IV SL.',
+            'En Guinea, ambos directivos impulsan proyectos inmobiliarios modernos, corredores de transporte comercial y canales de talento futbolístico hacia Europa.',
         },
       ],
     },
     partnershipsIntro: {
       sectionLabel: '03 / COLABORACIONES',
-      heading: 'Un punto de partida claro para la conversación adecuada.',
-      copy: 'Explore las áreas de trabajo que conectan con su organización, sus objetivos y la oportunidad que desea plantear.',
+      heading: 'Un liderazgo unificado para alianzas de alto valor.',
+      copy: 'Ya sea en fútbol europeo, inversión estratégica, transporte comercial o promoción inmobiliaria, dialogue directamente con ambos co-CEOs.',
       pathways: [
         {
-          title: 'Clubes y agentes del fútbol',
+          title: 'Socios de Transporte e Inmobiliaria',
           description:
-            'Consultas relativas a la representación de jugadores, identificación de talento y oportunidades en el fútbol europeo.',
-          categoryParam: 'football-representation',
+            'Contratos de flotas y logística, alianzas de promoción inmobiliaria y activos comerciales o residenciales entre EE. UU. y Guinea mediante Banajou Kounka.',
+          categoryParam: 'transport-real-estate',
         },
         {
-          title: 'Inversores y socios empresariales',
+          title: 'Inversores y Grupos Empresariales',
           description:
-            'Conversaciones sobre inversión deportiva, intereses empresariales y posibles vías de colaboración.',
+            'Mandatos de coinversión, alianzas financieras y proyectos multisectoriales a través de Kouankan IV SL y el conjunto del grupo.',
           categoryParam: 'sporting-investment',
         },
         {
-          title: 'Instituciones y representantes públicos',
+          title: 'Clubes y Entidades del Fútbol',
           description:
-            'Consultas relativas a iniciativas deportivas y posibles áreas de cooperación.',
-          categoryParam: 'institutional-cooperation',
+            'Conversaciones directas de captación, representación de jugadores y proyección hacia ligas españolas y europeas con Sport World Africa.',
+          categoryParam: 'football-representation',
         },
       ],
-      action: 'Explorar consultas de colaboración',
+      action: 'Explorar vías de colaboración',
     },
     operatingPrinciples: {
-      sectionLabel: '04 / ENFOQUE',
-      heading: 'Definido por la claridad, la estructura y la discreción.',
-      copy: 'Cada conversación —ya se refiera a la trayectoria de un futbolista o a una oportunidad de inversión— se rige por criterios profesionales constantes.',
+      sectionLabel: '04 / NUESTRA FORMA DE CONSTRUIR',
+      heading: 'Propiedad compartida, fortalezas complementarias, ejecución global.',
+      copy: 'Detrás de cada empresa existe una alianza directa entre Ibrahima Traoré y Ahmed Diabaté basada en la confianza, la responsabilidad y los resultados concretos.',
       principles: [
         {
           number: '01',
-          title: 'Mandatos societarios diferenciados',
+          title: 'Copropiedad Unificada',
           description:
-            'La clara separación estructural entre la representación de futbolistas (Sport World Africa) y las actividades de inversión (Kouankan IV SL) garantiza que cada interlocutor trate con la entidad adecuada.',
+            'Tanto Ibrahima Traoré como Ahmed Diabaté lideran conjuntamente cada sociedad, alineando la estrategia corporativa con la ejecución sobre el terreno.',
         },
         {
           number: '02',
-          title: 'Alineación a largo plazo',
+          title: 'Solidez Multisectorial',
           description:
-            'Enfoque en oportunidades donde el perfil del jugador, las necesidades deportivas del club o el objetivo de inversión muestran una compatibilidad sólida y duradera.',
+            'La unión entre fútbol profesional, inversión, transporte logístico e inmobiliaria genera crecimiento equilibrado en sectores de la economía real.',
         },
         {
           number: '03',
-          title: 'Supervisión ejecutiva y confidencialidad',
+          title: 'Alcance Tricontinental',
           description:
-            'Las consultas profesionales, conversaciones con clubes y diálogos de inversión se gestionan bajo estricta discreción y con implicación directiva directa.',
+            'La presencia en España, Estados Unidos y Guinea permite gestionar proyectos de principio a fin, desde la estructuración hasta la entrega.',
         },
       ],
     },
     closingSection: {
-      heading: 'Comience con un objetivo compartido.',
-      copy: 'Presente a su organización, explique su interés y exponga la conversación que desea iniciar.',
-      action: 'Contacto',
+      heading: 'Construya el próximo hito con nosotros.',
+      copy: 'Presente su organización e indíquenos en qué sector —deporte, inversión, transporte o inmobiliaria— desea colaborar con Ibrahima Traoré y Ahmed Diabaté.',
+      action: 'Contactar con los Co-CEOs',
     },
   },
 
   ceoMessage: {
-    eyebrow: 'MENSAJE DEL CEO',
+    eyebrow: 'MENSAJE CONJUNTO DE LOS CO-CEOs',
     quoteHeadline:
-      '«Tanto en el fútbol como en la inversión, los resultados duraderos se construyen sobre la preparación, la claridad y la confianza mutua.»',
-    salutation: 'A nuestros socios, interlocutores del fútbol y coinversores,',
+      '«El verdadero impacto surge cuando dos líderes comparten un mismo estándar: crear empresas que conecten África, Europa y Estados Unidos mediante la confianza y la ejecución real.»',
+    salutation: 'A nuestros socios, clientes, clubes y coinversores,',
     paragraph1:
-      'Al establecer nuestra base societaria en España, el propósito fue claro: consolidar una estructura internacional sólida desde la cual desarrollar tanto la representación de futbolistas como la inversión estratégica con el rigor y la dedicación que cada ámbito exige.',
+      'Lo que hemos construido juntos responde a una visión compartida. Como cofundadores y socios en todas las compañías de nuestro grupo, unimos nuestras capacidades complementarias con un objetivo claro: levantar empresas sólidas que operen con integridad a escala internacional.',
     paragraph2:
-      'A través de Sport World Africa, nuestro trabajo se centra en identificar talento futbolístico y acompañar a los jugadores hacia oportunidades profesionales en clubes europeos —especialmente en España, donde la exigencia deportiva requiere una preparación minuciosa—. A través de Kouankan IV SL, trasladamos esa misma visión de largo plazo a la inversión deportiva y a otros intereses empresariales con fundamentos sólidos.',
+      'En España, Sport World Africa abre oportunidades reales para talentos del fútbol hacia clubes europeos, mientras Kouankan IV SL canaliza inversiones hacia iniciativas deportivas y empresariales estratégicas. Entre Estados Unidos y Guinea, Banajou Kounka Transport & Immobilier aplica ese mismo rigor en flotas de transporte fiables, logística avanzada y desarrollos inmobiliarios de primer nivel.',
     paragraph3:
-      'Tanto si representa a un club profesional, a un grupo inversor, a una empresa o a una institución, le invito a iniciar un diálogo directo y bien estructurado orientado a crear valor duradero.',
+      'Cada proyecto refleja nuestro compromiso conjunto: generar oportunidades en el campo, garantizar movilidad segura en corredores clave y edificar activos inmobiliarios y financieros perdurables. Damos la bienvenida a socios dispuestos a construir el futuro junto a nosotros.',
     signOffLabel: 'Atentamente,',
-    name: 'Ibrahima Traore',
-    role: 'Consejero Delegado (CEO) · Sport World Africa y Kouankan IV SL',
-    jurisdiction: 'Sociedades registradas en España',
-    ctaLabel: 'Contactar con la Oficina del CEO',
+    name: 'Ibrahima Traoré & Ahmed Diabaté',
+    founderOneCaption: 'Ibrahima Traoré',
+    founderTwoCaption: 'Ahmed Diabaté',
+    role: 'Cofundadores y Consejeros Delegados (Co-CEOs) · Sport World Africa · Kouankan IV SL · Banajou Kounka Transport & Immobilier',
+    jurisdiction: 'España · Estados Unidos · Guinea',
+    ctaLabel: 'Escribir a la Oficina Ejecutiva',
   },
 
   businessPartnerCta: {
     eyebrow: '05 / SOCIOS EMPRESARIALES E INVERSORES',
-    heading: 'Colabore con Ibrahima Traore en fútbol e inversión.',
-    lead: 'Tanto si representa a un grupo inversor, una corporación empresarial o un club de fútbol europeo, damos la bienvenida a conversaciones estructuradas basadas en objetivos compartidos y valor a largo plazo.',
+    heading:
+      'Colabore con Ibrahima Traoré & Ahmed Diabaté en fútbol, inversión, transporte e inmobiliaria.',
+    lead: 'Tanto si representa a un grupo inversor, a un socio de logística o promoción inmobiliaria, o a un club europeo de fútbol, ambos co-CEOs impulsan alianzas sólidas basadas en confianza mutua.',
     supporting:
-      'A través de Kouankan IV SL y Sport World Africa —ambas registradas en España— los socios empresariales pueden dialogar directamente sobre inversiones deportivas, proyectos comerciales internacionales y oportunidades en el fútbol europeo.',
+      'A través de Sport World Africa, Kouankan IV SL (España) y Banajou Kounka Transport & Immobilier (EE. UU. y Guinea), nuestros socios acceden directamente al liderazgo conjunto en tres mercados estratégicos.',
     primaryAction: 'Iniciar conversación de socios',
-    secondaryAction: 'Revisar criterios de colaboración',
-    confidentialityBadge: 'Revisión ejecutiva directa · Estricta confidencialidad',
-    jurisdictionBadge: 'Sociedades registradas en España',
+    secondaryAction: 'Revisar áreas de colaboración',
+    confidentialityBadge: 'Revisión ejecutiva conjunta · Implicación directa de ambos Co-CEOs',
+    jurisdictionBadge: 'España · Estados Unidos · Guinea',
     tracks: [
       {
-        tag: '01 / COMERCIAL Y ESTRATÉGICO',
-        title: 'Socios empresariales y alianzas',
-        entity: 'Kouankan IV SL · Sport World Africa',
+        tag: '01 / TRANSPORTE E INMOBILIARIA',
+        title: 'Movilidad, Logística y Propiedad',
+        entity: 'Banajou Kounka Transport & Immobilier · EE. UU. y Guinea',
         description:
-          'Alianzas estratégicas, iniciativas comerciales internacionales y colaboraciones empresariales en mercados europeos e internacionales.',
-        actionLabel: 'Proponer alianza empresarial',
-        categoryParam: 'business-partnership',
+          'Soluciones de transporte comercial, flotas logísticas y desarrollos inmobiliarios que conectan Estados Unidos y Guinea.',
+        actionLabel: 'Consultar sobre Transporte e Inmobiliaria',
+        categoryParam: 'transport-real-estate',
       },
       {
         tag: '02 / CAPITAL Y COINVERSIÓN',
-        title: 'Inversores y grupos privados',
-        entity: 'Kouankan IV SL',
+        title: 'Inversores y Alianzas Estratégicas',
+        entity: 'Kouankan IV SL · España',
         description:
-          'Mandatos de inversión deportiva, estructuras de coinversión y oportunidades empresariales con base en España.',
+          'Mandatos de inversión deportiva, estructuras de coinversión y proyectos empresariales liderados por ambos CEOs.',
         actionLabel: 'Hablar sobre inversión',
         categoryParam: 'sporting-investment',
       },
       {
         tag: '03 / ÁMBITO DEPORTIVO',
-        title: 'Clubes y directores deportivos',
-        entity: 'Sport World Africa',
+        title: 'Clubes y Directores Deportivos',
+        entity: 'Sport World Africa · España',
         description:
-          'Representación de futbolistas, identificación de talento y proyección hacia clubes profesionales en España y Europa.',
-        actionLabel: 'Contactar sobre representación',
+          'Representación de futbolistas, identificación de talento y proyección hacia clubes de España y Europa.',
+        actionLabel: 'Contactar sobre fútbol',
         categoryParam: 'football-representation',
       },
     ],
   },
 
   profile: {
-    eyebrow: '01 / PERFIL EJECUTIVO',
-    title: 'Ibrahima Traore',
-    subtitle: 'Liderazgo ejecutivo en representación de futbolistas e inversión.',
+    eyebrow: '01 / PERFIL EJECUTIVO CONJUNTO',
+    title: 'Ibrahima Traoré & Ahmed Diabaté',
+    subtitle:
+      'Cofundadores y Co-CEOs unidos en representación futbolística, inversión estratégica, transporte e inmobiliaria.',
     openingCopy:
-      'Ibrahima Traore dirige Sport World Africa y Kouankan IV SL, dos sociedades registradas en España. Sus actividades profesionales abarcan la representación de futbolistas, la inversión deportiva y otros intereses empresariales.',
-    portraitCaption: 'Ibrahima Traore — CEO, Sport World Africa y Kouankan IV SL',
-    portraitNote: 'Sociedades registradas en España · Fútbol internacional e Inversión',
+      'Socios y copropietarios a partes iguales, Ibrahima Traoré y Ahmed Diabaté lideran conjuntamente un grupo empresarial con presencia en España, Estados Unidos y Guinea.',
+    partnershipStoryHeading: 'Cómo Construimos Este Grupo Juntos',
+    partnershipStoryCopy:
+      'Combinando la red deportiva y corporativa de Ibrahima Traoré en España con la trayectoria operativa de Ahmed Diabaté en logística de transporte y desarrollo inmobiliario entre Estados Unidos y Guinea, ambos líderes crearon una plataforma capaz de ejecutar proyectos complejos de extremo a extremo: abrir carreras internacionales en el fútbol, desplegar capital con rigor y construir infraestructuras inmobiliarias y de movilidad esenciales.',
+    portraitCaption: 'Ibrahima Traoré — Cofundador y Co-CEO',
+    portraitNote: 'España · EE. UU. · Guinea · Fútbol, Inversión, Transporte e Inmobiliaria',
+    founderTwoCaption: 'Ahmed Diabaté — Cofundador y Co-CEO',
+    founderTwoNote: 'CEO, Banajou Kounka Transport & Immobilier · Copropietario del Grupo',
     footballSection: {
       label: 'SPORT WORLD AFRICA',
       heading: 'Representación de futbolistas',
-      copy: 'A través de Sport World Africa, su trabajo se centra en el talento futbolístico y las oportunidades con clubes en Europa. Las actividades de la empresa incluyen la identificación de jugadores y el apoyo en la búsqueda de oportunidades profesionales, especialmente dentro del fútbol español.',
+      copy: 'A través de Sport World Africa en España, ambos directivos trabajan unidos para identificar talento futbolístico destacado y guiarlo hacia clubes profesionales europeos.',
       highlights: [
-        'Identificación de talento futbolístico con proyección para competiciones europeas',
-        'Representación de futbolistas e interlocución estructurada con clubes',
-        'Vías de proyección hacia el fútbol europeo, con especial atención a España',
+        'Detección de talento con proyección para competiciones europeas',
+        'Representación integral y negociación estructurada con clubes',
+        'Acceso profesional centrado en España y el mercado europeo',
       ],
     },
     investmentSection: {
       label: 'KOUANKAN IV SL',
-      heading: 'Actividades de inversión',
-      copy: 'A través de Kouankan IV SL, sus intereses empresariales se extienden a la inversión deportiva y otras actividades de inversión. Esto configura un ámbito de actuación diferenciado junto a su labor en la representación de futbolistas.',
+      heading: 'Inversión deportiva y empresarial',
+      copy: 'Registrada en España y codirigida por ambos co-CEOs, Kouankan IV SL impulsa participaciones vinculadas al deporte y proyectos empresariales transfronterizos.',
       highlights: [
-        'Iniciativas de inversión vinculadas al ámbito deportivo',
-        'Otras actividades de inversión empresarial y comercial',
-        'Enfoque orientado a la colaboración con socios privados e institucionales',
+        'Mandatos de inversión en activos e infraestructuras deportivas',
+        'Inversiones empresariales y comerciales multisectoriales',
+        'Gobernanza conjunta orientada a socios institucionales y privados',
+      ],
+    },
+    banajouSection: {
+      label: 'BANAJOU KOUNKA TRANSPORT & IMMOBILIER',
+      heading: 'Transporte e Inmobiliaria',
+      copy: 'Activa entre Estados Unidos y Guinea bajo la copropiedad de Ahmed Diabaté e Ibrahima Traoré, Banajou Kounka presta servicios fiables de transporte, logística y desarrollo inmobiliario.',
+      highlights: [
+        'Transporte comercial, gestión de flotas y logística de carga',
+        'Promoción inmobiliaria residencial, comercial y desarrollo de suelo en Guinea',
+        'Coordinación operativa y suministros entre Estados Unidos y Guinea',
       ],
     },
     leadershipSummary: {
-      heading: 'Resumen de dirección ejecutiva',
-      caption: 'Cargos directivos y enfoque de las sociedades registradas en España.',
+      heading: 'Matriz de Copropiedad y Dirección',
+      caption: 'Las tres empresas coparticipadas y dirigidas por Ibrahima Traoré & Ahmed Diabaté.',
       columns: {
         company: 'Sociedad',
-        role: 'Cargo',
-        focus: 'Enfoque',
-        registration: 'Registro',
+        role: 'Copropiedad y Cargo',
+        focus: 'Sectores e Impacto',
+        registration: 'Sede / Operaciones',
       },
       rows: [
         {
+          company: 'Banajou Kounka Transport & Immobilier',
+          role: 'Copropietarios y Co-CEOs (Ahmed Diabaté & Ibrahima Traoré)',
+          focus: 'Transporte comercial, logística y promoción inmobiliaria',
+          registration: 'EE. UU. y Guinea',
+        },
+        {
           company: 'Sport World Africa',
-          role: 'CEO',
-          focus: 'Representación de futbolistas',
+          role: 'Copropietarios y Co-CEOs (Ibrahima Traoré & Ahmed Diabaté)',
+          focus: 'Representación futbolística y oportunidades en Europa',
           registration: 'España',
         },
         {
           company: 'Kouankan IV SL',
-          role: 'CEO',
-          focus: 'Inversión deportiva y otras actividades de inversión',
+          role: 'Copropietarios y Co-CEOs (Ibrahima Traoré & Ahmed Diabaté)',
+          focus: 'Inversión deportiva y empresarial',
           registration: 'España',
         },
       ],
     },
     closing: {
-      heading: 'Explore las empresas detrás de su labor.',
+      heading: 'Explore las tres empresas que construyeron juntos.',
       action: 'Ver empresas',
     },
   },
 
   companies: {
-    eyebrow: '02 / VISIÓN CORPORATIVA',
-    title: 'Empresas y Áreas de Trabajo',
+    eyebrow: '02 / CARTERA CORPORATIVA',
+    title: 'Empresas Construidas Juntos',
     introduction:
-      'Sport World Africa y Kouankan IV SL reflejan dos ámbitos diferenciados del liderazgo de Ibrahima Traore: la representación de futbolistas y las actividades de inversión.',
-    registrationBadge: 'Registradas en España · Dirigidas por su CEO, Ibrahima Traore',
+      'Sport World Africa, Kouankan IV SL y Banajou Kounka Transport & Immobilier muestran la amplitud de lo que Ibrahima Traoré y Ahmed Diabaté copropietan y operan entre Europa, Norteamérica y África Occidental.',
+    registrationBadge: 'Copropiedad de los Co-CEOs Ibrahima Traoré & Ahmed Diabaté · España · EE. UU. · Guinea',
     sportWorldAfrica: {
       label: 'ENTIDAD 01 / SPORT WORLD AFRICA',
       name: 'Sport World Africa',
-      category: 'Representación de futbolistas',
-      heading: 'Talento futbolístico. Oportunidades europeas.',
-      copy: 'Sport World Africa opera en el ámbito de la representación de futbolistas. Su labor consiste en identificar jugadores y ayudarles a explorar oportunidades en clubes europeos, especialmente en España.',
+      category: 'Representación de futbolistas · España',
+      heading: 'Descubriendo talento. Abriendo las puertas de Europa.',
+      copy: 'Registrada en España y dirigida conjuntamente por Ibrahima Traoré y Ahmed Diabaté, Sport World Africa conecta futbolistas prometedores con clubes y direcciones deportivas de España y Europa.',
       blocks: [
         {
           title: 'Identificación de talento',
           description:
-            'Identificación de futbolistas cuyas cualidades pueden alinearse con oportunidades en el fútbol europeo.',
+            'Evaluación de jugadores cuyo nivel técnico y competitivo encaja con el fútbol europeo.',
         },
         {
           title: 'Representación de jugadores',
           description:
-            'Apoyo en conversaciones y oportunidades profesionales que involucran a jugadores y clubes.',
+            'Asesoramiento cercano y negociaciones transparentes en beneficio de futbolistas y clubes.',
         },
         {
           title: 'Oportunidades europeas',
           description:
-            'Enfoque en las vías de acceso al fútbol europeo, con especial atención a España.',
+            'Vías profesionales estructuradas que unen África y España en el fútbol internacional.',
         },
       ],
-      action: 'Plantear una consulta de fútbol',
+      action: 'Consultar sobre fútbol',
       categoryParam: 'football-representation',
     },
     kouankan: {
       label: 'ENTIDAD 02 / KOUANKAN IV SL',
       name: 'Kouankan IV SL',
-      category: 'Inversión deportiva y empresarial',
-      heading: 'Intereses de inversión en el deporte y los negocios.',
-      copy: 'Kouankan IV SL se centra en la inversión deportiva y otras actividades de inversión. Ofrece un enfoque empresarial diferenciado junto a la labor de representación futbolística de Sport World Africa.',
+      category: 'Inversión deportiva y empresarial · España',
+      heading: 'Capital estratégico entre deporte y empresa.',
+      copy: 'Copropiedad de ambos directivos y constituida en España, Kouankan IV SL canaliza capital hacia iniciativas deportivas, activos estratégicos y proyectos comerciales de largo alcance.',
       blocks: [
         {
           title: 'Inversión deportiva',
-          description: 'Intereses de inversión vinculados con actividades deportivas.',
+          description: 'Participación de capital en clubes, proyectos e infraestructuras del deporte.',
         },
         {
-          title: 'Otras actividades de inversión',
-          description:
-            'Intereses de inversión más amplios, más allá de la representación de futbolistas.',
+          title: 'Iniciativas comerciales',
+          description: 'Inversiones estructuradas en comercio, servicios y corredores estratégicos.',
         },
         {
-          title: 'Conversaciones empresariales',
+          title: 'Alianzas duraderas',
           description:
-            'Un punto de partida para abordar intereses relevantes y posibles colaboraciones.',
+            'Colaboración directa con coinversores, grupos privados e instituciones afines.',
         },
       ],
-      action: 'Plantear una consulta empresarial',
+      action: 'Consultar sobre inversión',
       categoryParam: 'sporting-investment',
+    },
+    banajou: {
+      label: 'ENTIDAD 03 / BANAJOU KOUNKA TRANSPORT & IMMOBILIER',
+      name: 'Banajou Kounka Transport & Immobilier',
+      category: 'Transporte, Logística e Inmobiliaria · EE. UU. y Guinea',
+      heading: 'Movilidad moderna e inmobiliaria referente entre EE. UU. y Guinea.',
+      copy: 'Cofundada y construida por Ahmed Diabaté e Ibrahima Traoré entre Estados Unidos y Guinea, Banajou Kounka impulsa el transporte comercial fiable, la logística internacional y la promoción inmobiliaria de calidad.',
+      blocks: [
+        {
+          title: 'Transporte y Flotas Logísticas',
+          description:
+            'Operaciones fiables de transporte comercial, gestión de flotas y logística entre EE. UU. y Guinea.',
+        },
+        {
+          title: 'Inmobiliaria y Promoción',
+          description:
+            'Desarrollo de complejos residenciales, activos comerciales y proyectos de suelo con valor duradero.',
+        },
+        {
+          title: 'Ejecución EE. UU. – Guinea',
+          description:
+            'Doble presencia directiva que combina estándares norteamericanos y profundo conocimiento de Guinea.',
+        },
+      ],
+      action: 'Consultar Transporte e Inmobiliaria',
+      categoryParam: 'transport-real-estate',
     },
   },
 
   partnerships: {
     eyebrow: '03 / COLABORACIONES',
-    title: 'Explorar una Conexión Profesional',
+    title: 'Explore una Alianza Con Nosotros',
     introduction:
-      'Las colaboraciones relevantes comienzan con una comprensión clara de las personas involucradas, el objetivo y la oportunidad propuesta.',
+      'Los grandes proyectos comienzan con líderes alineados. Póngase en contacto con Ibrahima Traoré y Ahmed Diabaté en cualquiera de nuestras cuatro líneas de colaboración.',
     sections: [
       {
         number: '01',
-        audience: 'Clubes y agentes del fútbol',
-        companyContext: 'Sport World Africa',
+        audience: 'Socios de transporte, logística e inmobiliaria',
+        companyContext: 'Banajou Kounka Transport & Immobilier · EE. UU. y Guinea',
         description:
-          'Interlocución directa con directores deportivos, ejecutivos de clubes, departamentos de captación y agentes autorizados del fútbol interesados en la representación de jugadores y las oportunidades en el fútbol europeo, especialmente en España.',
+          'Colabore con Ahmed Diabaté e Ibrahima Traoré en flotas de transporte comercial, logística de carga o desarrollos inmobiliarios residenciales y comerciales en Guinea y Estados Unidos.',
         topicsLabel: 'Temas de consulta relevantes',
         topics: [
-          'Representación de futbolistas y necesidades de plantilla',
-          'Identificación de talento y perfiles deportivos',
-          'Oportunidades con clubes europeos, especialmente en España',
+          'Contratos de transporte comercial y alianzas de flotas',
+          'Coinversión inmobiliaria y promociones en Guinea',
+          'Suministro EE. UU.–Guinea y logística transatlántica',
         ],
-        action: 'Iniciar una consulta de fútbol',
-        categoryParam: 'football-representation',
+        action: 'Iniciar consulta de Transporte e Inmobiliaria',
+        categoryParam: 'transport-real-estate',
       },
       {
         number: '02',
-        audience: 'Inversores y socios empresariales',
-        companyContext: 'Kouankan IV SL',
+        audience: 'Clubes y agentes del fútbol',
+        companyContext: 'Sport World Africa · España',
         description:
-          'Diálogo estructurado con coinversores, directivos, socios privados y operadores comerciales que exploren oportunidades de inversión deportiva u otras actividades de inversión vinculadas a Kouankan IV SL.',
+          'Interlocución directa con directores deportivos, ejecutivos de clubes y departamentos de captación sobre representación de futbolistas y oportunidades en España y Europa.',
         topicsLabel: 'Temas de consulta relevantes',
         topics: [
-          'Oportunidades de inversión deportiva y proyectos conjuntos',
-          'Otras actividades de inversión e intereses empresariales',
-          'Colaboración empresarial estratégica entre Europa y África',
+          'Representación de futbolistas y necesidades de plantilla',
+          'Identificación de talento y valoración deportiva',
+          'Oportunidades en clubes españoles y europeos',
         ],
-        action: 'Iniciar una consulta de inversión',
-        categoryParam: 'sporting-investment',
+        action: 'Iniciar consulta de fútbol',
+        categoryParam: 'football-representation',
       },
       {
         number: '03',
-        audience: 'Instituciones y representantes públicos',
-        companyContext: 'Sport World Africa y Kouankan IV SL',
+        audience: 'Inversores y socios empresariales',
+        companyContext: 'Kouankan IV SL · España',
         description:
-          'Relación con federaciones deportivas, autoridades públicas, representantes diplomáticos y organismos institucionales en torno a iniciativas deportivas y posibles ámbitos de cooperación.',
+          'Diálogo estructurado con coinversores, grupos privados y operadores interesados en inversiones deportivas o alianzas empresariales entre Europa, EE. UU. y África.',
         topicsLabel: 'Temas de consulta relevantes',
         topics: [
-          'Iniciativas deportivas y cooperación internacional',
-          'Diálogo institucional sobre el desarrollo deportivo',
-          'Programas conjuntos de ámbito deportivo y empresarial',
+          'Oportunidades de inversión deportiva y joint ventures',
+          'Inversiones comerciales diversificadas España–EE. UU.–África',
+          'Participaciones estratégicas a largo plazo',
         ],
-        action: 'Iniciar una consulta institucional',
+        action: 'Iniciar consulta de inversión',
+        categoryParam: 'sporting-investment',
+      },
+      {
+        number: '04',
+        audience: 'Instituciones y organismos públicos',
+        companyContext: 'Grupo · España, EE. UU. y Guinea',
+        description:
+          'Colaboración con ministerios, federaciones, ayuntamientos y entidades públicas en infraestructura inmobiliaria urbana, movilidad sostenible y programas deportivos.',
+        topicsLabel: 'Temas de consulta relevantes',
+        topics: [
+          'Proyectos público-privados de vivienda y movilidad',
+          'Fomento deportivo juvenil y cooperación internacional',
+          'Programas bilaterales de comercio e inversión',
+        ],
+        action: 'Iniciar consulta institucional',
         categoryParam: 'institutional-cooperation',
       },
     ],
     preparationGuide: {
       label: 'GUÍA DE PREPARACIÓN',
-      heading: 'Ayúdenos a comprender su consulta',
-      intro: 'Por favor, presente a su organización y comparta:',
+      heading: 'Ayúdenos a canalizar su propuesta',
+      intro: 'Por favor, presente a su organización e indique:',
       items: [
         'El propósito de su consulta.',
-        'La empresa o el área de trabajo correspondiente.',
-        'La oportunidad que desea tratar.',
-        'Los países u organizaciones involucrados.',
-        'Cualquier plazo o calendario relevante.',
+        'La empresa de interés (Sport World Africa, Kouankan IV SL o Banajou Kounka Transport & Immobilier).',
+        'La oportunidad o el alcance del proyecto a tratar.',
+        'Los países involucrados (España, EE. UU., Guinea u otro mercado).',
+        'El calendario previsto o hitos clave.',
       ],
     },
     closing: {
-      heading: 'Aporte una oportunidad clara a la conversación.',
+      heading: 'Presente un proyecto sólido a nuestra mesa directiva.',
       action: 'Realizar una consulta',
     },
   },
 
   contact: {
     eyebrow: '04 / CONTACTO',
-    title: 'Iniciar una Conversación',
+    title: 'Conecte con Nuestros Co-CEOs',
     introduction:
-      'Para representación de futbolistas, conversaciones de inversión, colaboraciones empresariales y consultas institucionales, preséntese y exponga su interés.',
-    directContactHeading: 'Oficina Ejecutiva y Ámbito Societario',
-    jurisdictionLabel: 'Registro societario',
-    jurisdictionText: 'España (Sport World Africa · Kouankan IV SL)',
-    companiesLabel: 'Áreas de liderazgo',
+      'Para proyectos de transporte e inmobiliaria, representación futbolística, inversión deportiva o cooperación institucional, escriba directamente a la Oficina Ejecutiva Conjunta de Ibrahima Traoré y Ahmed Diabaté.',
+    directContactHeading: 'Oficina Ejecutiva Conjunta y Alcance',
+    jurisdictionLabel: 'Jurisdicciones operativas',
+    jurisdictionText: 'España · Estados Unidos (EE. UU.) · Guinea',
+    companiesLabel: 'Sociedades copropiedad',
     companiesText:
-      'Sport World Africa (Representación de futbolistas) y Kouankan IV SL (Inversión deportiva y otras actividades de inversión)',
-    verifiedEmailLabel: 'Correo electrónico directo',
-    responseGuidanceHeading: 'Revisión de consultas',
+      'Banajou Kounka Transport & Immobilier (EE. UU. y Guinea) · Sport World Africa (España) · Kouankan IV SL (España)',
+    verifiedEmailLabel: 'Correo directo',
+    responseGuidanceHeading: 'Revisión conjunta',
     responseGuidanceText:
-      'Cada consulta se revisa de forma confidencial según la sociedad y el asunto indicados. Por favor, facilite un contexto claro sobre su organización para canalizar adecuadamente su mensaje.',
+      'Cada consulta llega directamente al equipo ejecutivo conjunto para su revisión confidencial entre Sport World Africa, Kouankan IV SL y Banajou Kounka Transport & Immobilier.',
     form: {
       fullNameLabel: 'Nombre completo',
       fullNamePlaceholder: 'Su nombre y apellidos',
       organizationLabel: 'Organización',
-      organizationPlaceholder: 'Club, empresa, institución o medio de comunicación',
+      organizationPlaceholder: 'Empresa, club, promotora, institución o grupo inversor',
       emailLabel: 'Correo electrónico profesional',
       emailPlaceholder: 'nombre@organizacion.com',
       countryLabel: 'País',
@@ -479,22 +571,23 @@ export const es: SiteDictionary = {
       categoryLabel: 'Categoría de la consulta',
       categoryPlaceholder: 'Seleccione una categoría',
       categories: [
-        { value: 'football-representation', label: 'Representación de futbolistas' },
-        { value: 'sporting-investment', label: 'Inversión deportiva' },
-        { value: 'business-partnership', label: 'Colaboración empresarial' },
+        { value: 'transport-real-estate', label: 'Transporte e Inmobiliaria (Banajou Kounka)' },
+        { value: 'football-representation', label: 'Representación de futbolistas (Sport World Africa)' },
+        { value: 'sporting-investment', label: 'Inversión deportiva (Kouankan IV SL)' },
+        { value: 'business-partnership', label: 'Alianza empresarial y Joint venture' },
         { value: 'institutional-cooperation', label: 'Cooperación institucional' },
         { value: 'media-enquiry', label: 'Consulta de medios / prensa' },
         { value: 'other-enquiry', label: 'Otra consulta' },
       ],
       messageLabel: 'Mensaje',
       messagePlaceholder:
-        'Por favor, indique el propósito de su consulta, la empresa o área de trabajo correspondiente, la oportunidad que desea tratar, los países u organizaciones involucrados y cualquier plazo relevante.',
+        'Indique su propuesta, la sociedad o sector correspondiente (Transporte e Inmobiliaria, Sport World Africa o Kouankan IV SL), los países involucrados y su plazo estimado.',
       privacyAcknowledgement:
         'Reconozco que la información facilitada en este formulario se utilizará únicamente para revisar y responder a mi consulta profesional de acuerdo con el',
       privacyLinkText: 'Aviso de privacidad',
       submitButton: 'Enviar consulta',
       submittingButton: 'Enviando consulta…',
-      successMessage: 'Gracias. Su consulta ha sido recibida.',
+      successMessage: 'Gracias. Su consulta ha sido entregada a nuestro equipo directivo.',
       errorMessage: 'No se ha podido enviar su consulta. Por favor, inténtelo de nuevo.',
       configurationNotice:
         'El envío directo del formulario está pendiente de las credenciales de correo de producción.',
@@ -519,35 +612,35 @@ export const es: SiteDictionary = {
     eyebrow: 'INFORMACIÓN LEGAL Y PRIVACIDAD',
     title: 'Aviso de Privacidad',
     subtitle:
-      'Cómo se trata la información enviada a través del sitio web oficial de Ibrahima Traore.',
+      'Cómo se trata la información enviada a través del sitio web oficial de los Co-CEOs Ibrahima Traoré y Ahmed Diabaté.',
     lastUpdatedLabel:
-      'Aplicable a las consultas relativas a Sport World Africa y Kouankan IV SL',
+      'Aplicable a consultas sobre Sport World Africa, Kouankan IV SL y Banajou Kounka Transport & Immobilier',
     sections: [
       {
         heading: '1. Finalidad del tratamiento de datos',
         paragraphs: [
-          'Este sitio web constituye la presencia ejecutiva oficial de Ibrahima Traore, CEO de Sport World Africa y Kouankan IV SL, ambas sociedades registradas en España.',
-          'Cuando envía una consulta a través del formulario de contacto, recopilamos la información que nos facilita —nombre completo, organización, correo electrónico profesional, país, categoría de consulta y mensaje— con la única finalidad de evaluar su solicitud y mantener la correspondencia profesional oportuna.',
+          'Este sitio web constituye la presencia ejecutiva oficial de los cofundadores y co-CEOs Ibrahima Traoré y Ahmed Diabaté, codirigeantes de Sport World Africa y Kouankan IV SL (España), junto con Banajou Kounka Transport & Immobilier (EE. UU. y Guinea).',
+          'Cuando envía una consulta mediante el formulario de contacto, recopilamos su nombre completo, organización, correo profesional, país, categoría y mensaje únicamente para valorar su propuesta y mantener la correspondencia profesional oportuna.',
         ],
       },
       {
         heading: '2. Base jurídica y confidencialidad',
         paragraphs: [
-          'Los datos se tratan sobre la base de su aceptación expresa al enviar el formulario y del interés legítimo para atender comunicaciones profesionales relativas a representación de futbolistas, inversión, colaboraciones empresariales o relaciones institucionales.',
-          'Las consultas se tratan bajo estricta confidencialidad profesional.',
+          'Los datos se tratan sobre la base de su aceptación expresa y el interés legítimo para atender consultas profesionales relativas a transporte, inmobiliaria, representación futbolística, inversión, relaciones institucionales o prensa.',
+          'Las consultas se gestionan bajo estricta confidencialidad en nuestra dirección conjunta.',
         ],
       },
       {
         heading: '3. Conservación y seguridad de los datos',
         paragraphs: [
-          'Los mensajes recibidos se conservan únicamente durante el tiempo necesario para valorar la conversación planteada, atender las comunicaciones profesionales derivadas o cumplir con las obligaciones legales españolas y europeas aplicables.',
-          'Se aplican medidas técnicas de seguridad, incluyendo validación de datos, limitación de envíos y cifrado en tránsito (HTTPS).',
+          'Los mensajes se conservan únicamente durante el tiempo necesario para estudiar la propuesta, dar seguimiento a las comunicaciones o cumplir con la normativa aplicable en España, EE. UU., Guinea y Europa.',
+          'Se aplican medidas de seguridad técnica como validación de entrada, control de frecuencia y cifrado HTTPS.',
         ],
       },
       {
         heading: '4. Sus derechos',
         paragraphs: [
-          'De conformidad con el Reglamento General de Protección de Datos (RGPD) y la Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD) de España, puede solicitar el acceso, la rectificación o la supresión de los datos enviados a través del canal de contacto de este sitio web.',
+          'De conformidad con el RGPD europeo y la LOPDGDD española, puede solicitar acceso, rectificación o supresión de sus datos personales a través del canal de contacto del sitio.',
         ],
       },
     ],
@@ -555,22 +648,22 @@ export const es: SiteDictionary = {
 
   footer: {
     description:
-      'CEO de Sport World Africa y Kouankan IV SL. Representación de futbolistas, inversión deportiva y negocios.',
+      'Cofundadores y Co-CEOs de Sport World Africa, Kouankan IV SL (España) y Banajou Kounka Transport & Immobilier (EE. UU. y Guinea).',
     navigationHeading: 'Navegación',
     languagesHeading: 'Idiomas',
     legalHeading: 'Información',
     privacySummary:
-      'Las consultas se tratan de forma confidencial para la correspondencia profesional de Sport World Africa y Kouankan IV SL (registradas en España).',
+      'Las consultas se atienden confidencialmente en todo el grupo: Sport World Africa, Kouankan IV SL (España) y Banajou Kounka Transport & Immobilier (EE. UU. y Guinea).',
     privacyPolicyLink: 'Información de privacidad',
     copyrightPrefix: '©',
-    allRightsReserved: 'Ibrahima Traore. Todos los derechos reservados.',
+    allRightsReserved: 'Ibrahima Traoré & Ahmed Diabaté. Todos los derechos reservados.',
   },
 
   notFound: {
     eyebrow: '404 / PÁGINA NO ENCONTRADA',
     heading: 'No se ha encontrado la página solicitada.',
     description:
-      'Por favor, regrese a la página de inicio de Ibrahima Traore, CEO de Sport World Africa y Kouankan IV SL, o utilice la navegación principal para explorar su perfil, sus empresas y las consultas de colaboración.',
+      'Regrese a la página de inicio de los Co-CEOs Ibrahima Traoré y Ahmed Diabaté (Sport World Africa, Kouankan IV SL y Banajou Kounka Transport & Immobilier) o utilice el menú superior.',
     primaryAction: 'Volver al inicio',
     secondaryAction: 'Contacto',
   },

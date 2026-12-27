@@ -20,27 +20,33 @@ export function buildPageMetadata(locale: Locale, page: PageKey): Metadata {
     verificationOther['msvalidate.01'] = SITE_CONFIG.bingSiteVerification;
   }
 
-  const portraitUrl = `${SITE_CONFIG.siteUrl}${SITE_CONFIG.portraits.heroDesk}`;
+  const ibrahimaPortraitUrl = `${SITE_CONFIG.siteUrl}${SITE_CONFIG.portraits.heroDesk}`;
+  const ahmedPortraitUrl = `${SITE_CONFIG.siteUrl}${SITE_CONFIG.portraits.ahmedHeroDesk}`;
 
   return {
     metadataBase: new URL(SITE_CONFIG.siteUrl),
     title: meta.title,
     description: meta.description,
     applicationName: SITE_CONFIG.name,
-    authors: [{ name: SITE_CONFIG.name, url: SITE_CONFIG.siteUrl }],
+    authors: [
+      { name: 'Ibrahima Traoré', url: SITE_CONFIG.siteUrl },
+      { name: 'Ahmed Diabaté', url: SITE_CONFIG.siteUrl },
+    ],
     creator: SITE_CONFIG.name,
     publisher: SITE_CONFIG.name,
     keywords: [
       'Ibrahima Traore',
       'Ibrahima Traoré',
-      'Ibrahima Traore CEO',
-      'Ibrahima Traore Official Website',
+      'Ahmed Diabate',
+      'Ahmed Diabaté',
+      'Ibrahima Traore Ahmed Diabate',
+      'Banajou Kounka Transport & Immobilier',
+      'Banajou Kounka',
       'Sport World Africa',
       'Kouankan IV SL',
-      'Ibrahima Traore Spain',
-      'Ibrahima Traore Football',
-      'Sport World Africa CEO',
-      'Kouankan IV SL CEO',
+      'CEO Spain USA Guinea',
+      'Transport Logistics Real Estate Guinea USA',
+      'Football Representation Spain',
     ],
     alternates: {
       canonical: canonicalUrl,
@@ -62,10 +68,16 @@ export function buildPageMetadata(locale: Locale, page: PageKey): Metadata {
           alt: `${SITE_CONFIG.name} — ${dict.home.hero.role}`,
         },
         {
-          url: portraitUrl,
-          width: 1200,
-          height: 1500,
-          alt: `Ibrahima Traore — Official Executive Portrait (${dict.home.hero.role})`,
+          url: ibrahimaPortraitUrl,
+          width: 800,
+          height: 840,
+          alt: `Ibrahima Traoré — Co-Founder & CEO (${dict.home.hero.entitiesValue})`,
+        },
+        {
+          url: ahmedPortraitUrl,
+          width: 800,
+          height: 840,
+          alt: `Ahmed Diabaté — Co-Founder & CEO (Banajou Kounka Transport & Immobilier)`,
         },
       ],
     },
@@ -73,7 +85,7 @@ export function buildPageMetadata(locale: Locale, page: PageKey): Metadata {
       card: 'summary_large_image',
       title: meta.title,
       description: meta.description,
-      images: [ogImageUrl, portraitUrl],
+      images: [ogImageUrl, ibrahimaPortraitUrl, ahmedPortraitUrl],
     },
     icons: {
       icon: [

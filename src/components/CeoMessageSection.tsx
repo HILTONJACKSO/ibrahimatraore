@@ -12,8 +12,8 @@ interface CeoMessageSectionProps {
 }
 
 /**
- * Editorial "Message from the CEO" section featuring Ibrahima Traore's
- * personal executive statement, desk portrait, and signature sign-off.
+ * Joint "Message from the Co-CEOs" section featuring both Co-Founders
+ * (Ibrahima Traoré & Ahmed Diabaté), dual desk portraits, and joint sign-off.
  */
 export function CeoMessageSection({
   locale,
@@ -30,18 +30,27 @@ export function CeoMessageSection({
     >
       <div className="container">
         <div className="ceo-message-grid">
-          {/* Left Column: Executive Desk Portrait & Monogram Seal */}
+          {/* Left Column: Dual Co-Founder Executive Portraits */}
           <div className="ceo-message-portrait-col">
-            <ExecutivePortraitCard
-              src={SITE_CONFIG.portraits.heroDesk}
-              alt={`${msg.name} — ${msg.role}`}
-              caption={msg.name}
-              subcaption={msg.jurisdiction}
-              aspectRatio="4 / 4.6"
-            />
+            <div className="ceo-dual-portrait-grid">
+              <ExecutivePortraitCard
+                src={SITE_CONFIG.portraits.heroDesk}
+                alt={`${msg.founderOneCaption} — ${msg.role}`}
+                caption={msg.founderOneCaption}
+                subcaption={msg.jurisdiction}
+                aspectRatio="4 / 4.5"
+              />
+              <ExecutivePortraitCard
+                src={SITE_CONFIG.portraits.ahmedHeroDesk}
+                alt={`${msg.founderTwoCaption} — ${msg.role}`}
+                caption={msg.founderTwoCaption}
+                subcaption={msg.jurisdiction}
+                aspectRatio="4 / 4.5"
+              />
+            </div>
           </div>
 
-          {/* Right Column: Architectural Executive Letterhead */}
+          {/* Right Column: Joint Architectural Executive Letterhead */}
           <article className="ceo-letter-card">
             <div className="ceo-letter-top-bar">
               <span className="eyebrow" style={{ marginBottom: 0 }}>
@@ -66,15 +75,35 @@ export function CeoMessageSection({
                 />
                 <text
                   x="32"
-                  y="41"
+                  y="28"
                   textAnchor="middle"
                   fill="#F7F5EF"
                   fontFamily="var(--font-serif)"
-                  fontSize="24"
+                  fontSize="14"
                   fontWeight="600"
-                  letterSpacing="0.06em"
+                  letterSpacing="0.08em"
                 >
                   IT
+                </text>
+                <line
+                  x1="16"
+                  y1="32"
+                  x2="48"
+                  y2="32"
+                  stroke="#A17D43"
+                  strokeWidth="1"
+                />
+                <text
+                  x="32"
+                  y="49"
+                  textAnchor="middle"
+                  fill="#F7F5EF"
+                  fontFamily="var(--font-serif)"
+                  fontSize="14"
+                  fontWeight="600"
+                  letterSpacing="0.08em"
+                >
+                  AD
                 </text>
               </svg>
             </div>
@@ -97,7 +126,8 @@ export function CeoMessageSection({
                 <SignatureLogo
                   variant="forest"
                   className="ceo-letter-signature"
-                  ariaLabel="Ibrahima Traore"
+                  ariaLabel={msg.name}
+                  includeSelectableText={false}
                 />
                 <p className="ceo-signoff-name">{msg.name}</p>
                 <p className="ceo-signoff-role">{msg.role}</p>

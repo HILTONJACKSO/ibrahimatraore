@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="IT · AD Monogram — Ibrahima Traoré &amp; Ahmed Diabaté">
+  <title>IT · AD — Ibrahima Traoré &amp; Ahmed Diabaté</title>
+  <rect width="128" height="128" rx="18" fill="#173B38" />
+  <rect x="7" y="7" width="114" height="114" rx="13" stroke="#A17D43" stroke-width="1.6" stroke-opacity="0.72" />
+  <circle cx="64" cy="64" r="46" stroke="#A17D43" stroke-width="0.9" stroke-opacity="0.25" />
+  <text
+    x="64"
+    y="54"
+    text-anchor="middle"
+    fill="#F7F5EF"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="25"
+    font-weight="600"
+    letter-spacing="3"
+  >IT</text>
+  <line x1="34" y1="64" x2="94" y2="64" stroke="#A17D43" stroke-width="1.5" stroke-opacity="0.85" />
+  <circle cx="64" cy="64" r="3" fill="#A17D43" />
+  <text
+    x="64"
+    y="92"
+    text-anchor="middle"
+    fill="#F7F5EF"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="25"
+    font-weight="600"
+    letter-spacing="3"
+  >AD</text>
+</svg>

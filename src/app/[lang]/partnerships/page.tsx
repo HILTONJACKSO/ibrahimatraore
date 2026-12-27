@@ -54,14 +54,21 @@ export default async function PartnershipsPage({
               <p className="lead-copy">{p.introduction}</p>
             </div>
 
-            <aside aria-label={dict.profile.portraitCaption}>
-              <ExecutivePortraitCard
-                src={SITE_CONFIG.portraits.deskWide}
-                alt={`${dict.profile.portraitCaption} — ${p.title}`}
-                caption={dict.profile.portraitCaption}
-                subcaption={dict.profile.portraitNote}
-                aspectRatio="16 / 11"
-              />
+            <aside aria-label={`${dict.profile.portraitCaption} · ${dict.profile.founderTwoCaption}`}>
+              <div className="dual-portrait-pair">
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.deskWide}
+                  alt={`${dict.profile.portraitCaption} — ${p.title}`}
+                  caption={dict.profile.portraitCaption}
+                  aspectRatio="16 / 11"
+                />
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.ahmedDeskWide}
+                  alt={`${dict.profile.founderTwoCaption} — ${p.title}`}
+                  caption={dict.profile.founderTwoCaption}
+                  aspectRatio="16 / 11"
+                />
+              </div>
             </aside>
           </div>
         </div>

@@ -6,6 +6,10 @@ interface HeroPitchCompositionProps {
   jurisdictionValue: string;
   entitiesLabel: string;
   entitiesValue: string;
+  founderOneName: string;
+  founderOneRole: string;
+  founderTwoName: string;
+  founderTwoRole: string;
   ariaLabel: string;
 }
 
@@ -14,103 +18,69 @@ export function HeroPitchComposition({
   jurisdictionValue,
   entitiesLabel,
   entitiesValue,
+  founderOneName,
+  founderOneRole,
+  founderTwoName,
+  founderTwoRole,
   ariaLabel,
 }: HeroPitchCompositionProps) {
-  const portraitPath = SITE_CONFIG.features.portraitPath;
-  const webpPath = portraitPath.replace(/\.jpg$/i, '.webp');
+  const founderOneImg = SITE_CONFIG.portraits.heroDesk;
+  const founderOneWebp = founderOneImg.replace(/\.jpg$/i, '.webp');
+  const founderTwoImg = SITE_CONFIG.portraits.ahmedHeroDesk;
+  const founderTwoWebp = founderTwoImg.replace(/\.jpg$/i, '.webp');
 
   return (
     <div className="pitch-architectural-frame" aria-label={ariaLabel}>
-      <div
-        style={{
-          position: 'relative',
-          width: '100%',
-          aspectRatio: '4 / 4.2',
-          overflow: 'hidden',
-          backgroundColor: '#173B38',
-          border: '1px solid rgba(161, 125, 67, 0.45)',
-        }}
-      >
-        <picture>
-          <source srcSet={webpPath} type="image/webp" />
-          <img
-            src={portraitPath}
-            alt="Ibrahima Traore — CEO of Sport World Africa and Kouankan IV SL"
-            width={800}
-            height={840}
-            fetchPriority="high"
-            style={{
-              width: '100%',
-              height: '100%',
-              objectFit: 'cover',
-              objectPosition: 'center top',
-              display: 'block',
-            }}
-          />
-        </picture>
+      <div className="hero-dual-stage">
+        <div className="hero-dual-portraits">
+          {/* Co-Founder 1: Ibrahima Traore */}
+          <figure className="hero-founder-card">
+            <div className="hero-founder-photo-wrap">
+              <picture>
+                <source srcSet={founderOneWebp} type="image/webp" />
+                <img
+                  src={founderOneImg}
+                  alt={`${founderOneName} — ${founderOneRole}`}
+                  width={800}
+                  height={840}
+                  fetchPriority="high"
+                />
+              </picture>
+            </div>
+            <figcaption className="hero-founder-caption">
+              <span className="hero-founder-name">{founderOneName}</span>
+              <span className="hero-founder-role">{founderOneRole}</span>
+            </figcaption>
+          </figure>
 
-        {/* Subtle Architectural Pitch Corner Overlay & IT Monogram Seal */}
-        <svg
-          viewBox="0 0 400 420"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-          style={{
-            position: 'absolute',
-            inset: 0,
-            width: '100%',
-            height: '100%',
-            pointerEvents: 'none',
-          }}
-          aria-hidden="true"
-        >
-          {/* Subtle inner gold frame lines */}
-          <rect
-            x="12"
-            y="12"
-            width="376"
-            height="396"
-            stroke="#A17D43"
-            strokeWidth="1"
-            strokeOpacity="0.55"
-          />
-          {/* Pitch corner arcs */}
-          <path
-            d="M 12 30 A 18 18 0 0 0 30 12"
-            stroke="#F7F5EF"
-            strokeWidth="1.2"
-            strokeOpacity="0.6"
-          />
-          <path
-            d="M 370 12 A 18 18 0 0 0 388 30"
-            stroke="#F7F5EF"
-            strokeWidth="1.2"
-            strokeOpacity="0.6"
-          />
-        </svg>
+          {/* Co-Founder 2: Ahmed Diabate */}
+          <figure className="hero-founder-card">
+            <div className="hero-founder-photo-wrap">
+              <picture>
+                <source srcSet={founderTwoWebp} type="image/webp" />
+                <img
+                  src={founderTwoImg}
+                  alt={`${founderTwoName} — ${founderTwoRole}`}
+                  width={800}
+                  height={840}
+                  fetchPriority="high"
+                />
+              </picture>
+            </div>
+            <figcaption className="hero-founder-caption">
+              <span className="hero-founder-name">{founderTwoName}</span>
+              <span className="hero-founder-role">{founderTwoRole}</span>
+            </figcaption>
+          </figure>
+        </div>
 
-        {/* Subtle Bottom Gradient & IT Monogram Seal */}
-        <div
-          aria-hidden="true"
-          style={{
-            position: 'absolute',
-            right: '18px',
-            bottom: '18px',
-            width: '46px',
-            height: '46px',
-            borderRadius: '50%',
-            backgroundColor: 'rgba(23, 59, 56, 0.92)',
-            border: '1px solid #A17D43',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            boxShadow: '0 6px 18px rgba(0, 0, 0, 0.32)',
-          }}
-        >
+        {/* Centered Joint Co-Ownership Crest Seal */}
+        <div className="hero-joint-crest" aria-hidden="true">
           <img
-            src="/brand/monogram-it.svg"
+            src="/brand/monogram-joint.svg"
             alt=""
-            width={34}
-            height={34}
+            width={40}
+            height={40}
             style={{ borderRadius: '50%' }}
           />
         </div>

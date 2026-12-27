@@ -143,7 +143,7 @@ export default async function ContactPage({
                         textUnderlineOffset: '4px',
                       }}
                     >
-                      <span>Ibrahima Traore — LinkedIn</span>
+                      <span>Ibrahima Traoré — LinkedIn</span>
                       <span aria-hidden="true">↗</span>
                     </a>
                   </div>

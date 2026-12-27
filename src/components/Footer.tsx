@@ -26,17 +26,17 @@ export function Footer({ locale, dict }: FooterProps) {
     <footer className="site-footer">
       <div className="container">
         <div className="footer-grid">
-          {/* Column 1: Ivory Signature & Professional Description */}
+          {/* Column 1: Ivory Joint Signature & Professional Description */}
           <div>
             <Link
               href={getLocalizedPath(locale, 'home')}
               aria-label={dict.a11y.homeSignatureLabel}
-              style={{ display: 'inline-block' }}
+              style={{ display: 'inline-block', marginBottom: '1rem' }}
             >
               <SignatureLogo
                 variant="ivory"
                 className="footer-signature"
-                ariaLabel="Ibrahima Traore"
+                ariaLabel={dict.a11y.homeSignatureLabel}
               />
             </Link>
             <p className="footer-description">{dict.footer.description}</p>
@@ -178,7 +178,7 @@ export function Footer({ locale, dict }: FooterProps) {
             {dict.footer.copyrightPrefix} {currentYear} {dict.footer.allRightsReserved}
           </p>
           <p style={{ letterSpacing: '0.06em', fontSize: '0.8rem' }}>
-            Sport World Africa · Kouankan IV SL
+            Sport World Africa · Kouankan IV SL · Banajou Kounka Transport &amp; Immobilier
           </p>
         </div>
       </div>

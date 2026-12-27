@@ -11,24 +11,28 @@ interface StructuredDataProps {
 export function StructuredData({ locale, dict, page }: StructuredDataProps) {
   const siteUrl = SITE_CONFIG.siteUrl;
   const pageUrl = getCanonicalUrl(locale, page);
-  const personId = `${siteUrl}/#ibrahima-traore`;
+  const ibrahimaId = `${siteUrl}/#ibrahima-traore`;
+  const ahmedId = `${siteUrl}/#ahmed-diabate`;
   const swaId = `${siteUrl}/#sport-world-africa`;
   const kouankanId = `${siteUrl}/#kouankan-iv-sl`;
+  const banajouId = `${siteUrl}/#banajou-kounka`;
   const websiteId = `${siteUrl}/#website`;
 
   const sameAsLinks = Object.values(SITE_CONFIG.socialLinks).filter(Boolean);
+  const coFoundersRef = [{ '@id': ibrahimaId }, { '@id': ahmedId }];
+  const allCompaniesRef = [{ '@id': swaId }, { '@id': kouankanId }, { '@id': banajouId }];
 
   const sportWorldAfricaOrg = {
     '@type': 'Organization',
     '@id': swaId,
     name: 'Sport World Africa',
     description: dict.home.companiesOverview.sportWorldAfrica.copy,
-    url: getCanonicalUrl(locale, 'companies'),
+    url: `${getCanonicalUrl(locale, 'companies')}#sport-world-africa`,
     address: {
       '@type': 'PostalAddress',
       addressCountry: 'ES',
     },
-    founder: { '@id': personId },
+    founder: coFoundersRef,
   };
 
   const kouankanOrg = {
@@ -37,109 +41,165 @@ export function StructuredData({ locale, dict, page }: StructuredDataProps) {
     name: 'Kouankan IV SL',
     legalName: 'Kouankan IV SL',
     description: dict.home.companiesOverview.kouankan.copy,
-    url: getCanonicalUrl(locale, 'companies'),
+    url: `${getCanonicalUrl(locale, 'companies')}#kouankan-iv-sl`,
     address: {
       '@type': 'PostalAddress',
       addressCountry: 'ES',
     },
-    founder: { '@id': personId },
+    founder: coFoundersRef,
   };
 
-  const portraitImages = [
+  const banajouOrg = {
+    '@type': 'Organization',
+    '@id': banajouId,
+    name: 'Banajou Kounka Transport & Immobilier',
+    alternateName: [
+      'BANAJOU KOUNKA TRANSPORT & IMMOBILIER',
+      'Banajou Kounka',
+    ],
+    description: dict.home.companiesOverview.banajou.copy,
+    url: `${getCanonicalUrl(locale, 'companies')}#banajou-kounka`,
+    areaServed: ['US', 'GN'],
+    founder: coFoundersRef,
+  };
+
+  const ibrahimaPortraits = [
     {
       '@type': 'ImageObject',
-      '@id': `${siteUrl}/#portrait-desk`,
+      '@id': `${siteUrl}/#portrait-ibrahima-desk`,
       url: `${siteUrl}${SITE_CONFIG.portraits.heroDesk}`,
       contentUrl: `${siteUrl}${SITE_CONFIG.portraits.heroDesk}`,
-      caption: `Ibrahima Traore — ${dict.home.hero.role}`,
-      name: 'Ibrahima Traore — Official Executive Portrait',
+      caption: `Ibrahima Traoré — ${dict.home.hero.role}`,
+      name: 'Ibrahima Traoré — Co-Founder & CEO Executive Portrait',
       description: dict.meta.home.description,
       representativeOfPage: true,
-      width: 1200,
-      height: 1500,
-      creditText: 'Ibrahima Traore',
-      copyrightNotice: '© Ibrahima Traore',
+      width: 800,
+      height: 840,
+      creditText: 'Ibrahima Traoré & Ahmed Diabaté',
+      copyrightNotice: '© Ibrahima Traoré & Ahmed Diabaté',
     },
     {
       '@type': 'ImageObject',
-      '@id': `${siteUrl}/#portrait-office`,
+      '@id': `${siteUrl}/#portrait-ibrahima-office`,
       url: `${siteUrl}${SITE_CONFIG.portraits.officeStanding}`,
       contentUrl: `${siteUrl}${SITE_CONFIG.portraits.officeStanding}`,
-      caption: `Ibrahima Traore — Executive Profile (${dict.home.hero.role})`,
-      name: 'Ibrahima Traore — Office Portrait',
+      caption: `Ibrahima Traoré — Executive Leadership Portrait`,
+      name: 'Ibrahima Traoré — Office Portrait',
       description: dict.meta.profile.description,
-      width: 1200,
-      height: 1500,
-      creditText: 'Ibrahima Traore',
-      copyrightNotice: '© Ibrahima Traore',
-    },
-    {
-      '@type': 'ImageObject',
-      '@id': `${siteUrl}/#portrait-leadership`,
-      url: `${siteUrl}${SITE_CONFIG.portraits.leadership}`,
-      contentUrl: `${siteUrl}${SITE_CONFIG.portraits.leadership}`,
-      caption: 'Ibrahima Traore — CEO of Sport World Africa & Kouankan IV SL',
-      name: 'Ibrahima Traore — Leadership Portrait',
-      description: dict.meta.companies.description,
-      width: 1200,
-      height: 1500,
-      creditText: 'Ibrahima Traore',
-      copyrightNotice: '© Ibrahima Traore',
+      width: 800,
+      height: 900,
+      creditText: 'Ibrahima Traoré & Ahmed Diabaté',
+      copyrightNotice: '© Ibrahima Traoré & Ahmed Diabaté',
     },
   ];
 
-  const personEntity: Record<string, unknown> = {
+  const ahmedPortraits = [
+    {
+      '@type': 'ImageObject',
+      '@id': `${siteUrl}/#portrait-ahmed-desk`,
+      url: `${siteUrl}${SITE_CONFIG.portraits.ahmedHeroDesk}`,
+      contentUrl: `${siteUrl}${SITE_CONFIG.portraits.ahmedHeroDesk}`,
+      caption: `Ahmed Diabaté — ${dict.home.hero.role}`,
+      name: 'Ahmed Diabaté — Co-Founder & CEO Executive Portrait',
+      description: dict.meta.home.description,
+      representativeOfPage: true,
+      width: 800,
+      height: 840,
+      creditText: 'Ibrahima Traoré & Ahmed Diabaté',
+      copyrightNotice: '© Ibrahima Traoré & Ahmed Diabaté',
+    },
+    {
+      '@type': 'ImageObject',
+      '@id': `${siteUrl}/#portrait-ahmed-office`,
+      url: `${siteUrl}${SITE_CONFIG.portraits.ahmedPortrait}`,
+      contentUrl: `${siteUrl}${SITE_CONFIG.portraits.ahmedPortrait}`,
+      caption: `Ahmed Diabaté — CEO of Banajou Kounka Transport & Immobilier`,
+      name: 'Ahmed Diabaté — Office Portrait',
+      description: dict.meta.profile.description,
+      width: 800,
+      height: 900,
+      creditText: 'Ibrahima Traoré & Ahmed Diabaté',
+      copyrightNotice: '© Ibrahima Traoré & Ahmed Diabaté',
+    },
+  ];
+
+  const ibrahimaEntity: Record<string, unknown> = {
     '@type': 'Person',
-    '@id': personId,
-    name: 'Ibrahima Traore',
+    '@id': ibrahimaId,
+    name: 'Ibrahima Traoré',
     givenName: 'Ibrahima',
-    familyName: 'Traore',
+    familyName: 'Traoré',
     alternateName: [
-      'Ibrahima Traoré',
+      'Ibrahima Traore',
       'Ibrahima Traore CEO',
-      'Ibrahima Traore — Sport World Africa',
-      'Ibrahima Traore — Kouankan IV SL',
+      'Ibrahima Traoré — Sport World Africa',
+      'Ibrahima Traoré — Kouankan IV SL',
+      'Ibrahima Traoré — Banajou Kounka Transport & Immobilier',
     ],
     jobTitle: dict.home.hero.role,
     description: dict.meta.home.description,
     url: getCanonicalUrl(locale, 'home'),
-    mainEntityOfPage: getCanonicalUrl(locale, 'home'),
-    image: portraitImages,
-    worksFor: [{ '@id': swaId }, { '@id': kouankanId }],
-    founder: [{ '@id': swaId }, { '@id': kouankanId }],
-    affiliation: [{ '@id': swaId }, { '@id': kouankanId }],
-    workLocation: {
-      '@type': 'Country',
-      name: 'Spain',
-      identifier: 'ES',
-    },
-    hasOccupation: {
-      '@type': 'Occupation',
-      name: 'Chief Executive Officer (CEO)',
-      occupationLocation: {
-        '@type': 'Country',
-        name: 'Spain',
-      },
-    },
+    mainEntityOfPage: getCanonicalUrl(locale, 'profile'),
+    image: ibrahimaPortraits,
+    worksFor: allCompaniesRef,
+    founder: allCompaniesRef,
+    affiliation: allCompaniesRef,
+    colleague: [{ '@id': ahmedId }],
     knowsLanguage: ['en', 'fr', 'es'],
     knowsAbout: [
       'Football representation',
-      'Talent identification',
-      'European football club opportunities',
-      'Spanish football',
+      'European football club pathways',
       'Sporting investment',
-      'Business investment',
+      'Commercial transport and logistics',
+      'Real estate development',
       'Sport World Africa',
       'Kouankan IV SL',
+      'Banajou Kounka Transport & Immobilier',
     ],
   };
 
   if (SITE_CONFIG.verifiedEmail) {
-    personEntity.email = `mailto:${SITE_CONFIG.verifiedEmail}`;
+    ibrahimaEntity.email = `mailto:${SITE_CONFIG.verifiedEmail}`;
   }
   if (sameAsLinks.length > 0) {
-    personEntity.sameAs = sameAsLinks;
+    ibrahimaEntity.sameAs = sameAsLinks;
   }
+
+  const ahmedEntity: Record<string, unknown> = {
+    '@type': 'Person',
+    '@id': ahmedId,
+    name: 'Ahmed Diabaté',
+    givenName: 'Ahmed',
+    familyName: 'Diabaté',
+    alternateName: [
+      'Ahmed Diabate',
+      'Ahmed Diabate CEO',
+      'Ahmed Diabaté — Banajou Kounka Transport & Immobilier',
+      'Ahmed Diabate — BANAJOU KOUNKA TRANSPORT & IMMOBILIER',
+      'Ahmed Diabaté — Sport World Africa',
+      'Ahmed Diabaté — Kouankan IV SL',
+    ],
+    jobTitle: dict.home.hero.role,
+    description: dict.meta.profile.description,
+    url: getCanonicalUrl(locale, 'home'),
+    mainEntityOfPage: getCanonicalUrl(locale, 'profile'),
+    image: ahmedPortraits,
+    worksFor: allCompaniesRef,
+    founder: allCompaniesRef,
+    affiliation: allCompaniesRef,
+    colleague: [{ '@id': ibrahimaId }],
+    knowsLanguage: ['en', 'fr', 'es'],
+    knowsAbout: [
+      'Transport and fleet logistics',
+      'Real estate development',
+      'USA and Guinea commercial operations',
+      'Sporting investment',
+      'Football representation',
+      'Banajou Kounka Transport & Immobilier',
+      'Sport World Africa',
+      'Kouankan IV SL',
+    ],
+  };
 
   const pageType =
     page === 'home' || page === 'profile'
@@ -154,7 +214,7 @@ export function StructuredData({ locale, dict, page }: StructuredDataProps) {
     {
       '@type': 'ListItem',
       position: 1,
-      name: 'Ibrahima Traore',
+      name: 'Ibrahima Traoré & Ahmed Diabaté',
       item: getCanonicalUrl(locale, 'home'),
     },
   ];
@@ -188,44 +248,44 @@ export function StructuredData({ locale, dict, page }: StructuredDataProps) {
   const faqByLocale = {
     en: [
       {
-        q: 'Who is Ibrahima Traore?',
-        a: 'Ibrahima Traore is an international football and investment executive serving as Chief Executive Officer (CEO) of Sport World Africa and Kouankan IV SL, two companies registered in Spain.',
+        q: 'Who are Ibrahima Traoré and Ahmed Diabaté?',
+        a: 'Ibrahima Traoré and Ahmed Diabaté are business partners, co-owners, and Co-CEOs leading Sport World Africa, Kouankan IV SL (Spain), and Banajou Kounka Transport & Immobilier (USA and Guinea).',
       },
       {
-        q: 'What companies does Ibrahima Traore lead as CEO?',
-        a: 'Ibrahima Traore is the CEO of Sport World Africa, which focuses on football representation, talent identification, and European club opportunities (particularly in Spain), and Kouankan IV SL, a Spain-registered company dedicated to sporting and business investment.',
+        q: 'What companies do Ibrahima Traoré and Ahmed Diabaté co-own together?',
+        a: 'Together they own and lead Banajou Kounka Transport & Immobilier (transport logistics and real estate across the USA and Guinea), Sport World Africa (football representation in Spain), and Kouankan IV SL (sporting and commercial investment in Spain).',
       },
       {
-        q: 'How can football clubs, investors, or business partners contact Ibrahima Traore?',
-        a: 'Football clubs, institutional partners, and investors can initiate direct executive dialogue with Ibrahima Traore through the official enquiry portal at https://ibrahimatraore.net/en/contact/.',
+        q: 'How can partners contact Ibrahima Traoré and Ahmed Diabaté?',
+        a: 'Business partners, football clubs, investors, and transport or real estate stakeholders can contact their joint executive office at https://ibrahimatraore.net/en/contact/.',
       },
     ],
     fr: [
       {
-        q: 'Qui est Ibrahima Traore ?',
-        a: 'Ibrahima Traore est un dirigeant international actif dans le football et l’investissement, Président-Directeur Général (PDG) de Sport World Africa et de Kouankan IV SL, deux sociétés immatriculées en Espagne.',
+        q: 'Qui sont Ibrahima Traoré et Ahmed Diabaté ?',
+        a: 'Ibrahima Traoré et Ahmed Diabaté sont associés, copropriétaires et co-PDG à la tête de Sport World Africa, Kouankan IV SL (Espagne) et Banajou Kounka Transport & Immobilier (États-Unis et Guinée).',
       },
       {
-        q: 'Quelles sociétés Ibrahima Traore dirige-t-il ?',
-        a: 'Ibrahima Traore dirige Sport World Africa (représentation de footballeurs, détection de talents et opportunités auprès de clubs européens, notamment en Espagne) ainsi que Kouankan IV SL (investissement sportif et entrepreneurial).',
+        q: 'Quelles entreprises Ibrahima Traoré et Ahmed Diabaté dirigent-ils ensemble ?',
+        a: 'Ils codétiennent et dirigent Banajou Kounka Transport & Immobilier (transport, logistique et promotion immobilière entre les États-Unis et la Guinée), Sport World Africa (représentation de footballeurs en Espagne) et Kouankan IV SL (investissement sportif et commercial en Espagne).',
       },
       {
-        q: 'Comment contacter Ibrahima Traore pour un partenariat ou un investissement ?',
-        a: 'Les clubs de football, investisseurs et partenaires institutionnels peuvent contacter directement Ibrahima Traore via le portail officiel sur https://ibrahimatraore.net/fr/contact/.',
+        q: 'Comment contacter Ibrahima Traoré et Ahmed Diabaté ?',
+        a: 'Les partenaires commerciaux, investisseurs, clubs de football et acteurs du transport ou de l’immobilier peuvent joindre leur direction conjointe sur https://ibrahimatraore.net/fr/contact/.',
       },
     ],
     es: [
       {
-        q: '¿Quién es Ibrahima Traore?',
-        a: 'Ibrahima Traore es un directivo internacional del ámbito del fútbol y la inversión, Consejero Delegado (CEO) de Sport World Africa y Kouankan IV SL, dos sociedades registradas en España.',
+        q: '¿Quiénes son Ibrahima Traoré y Ahmed Diabaté?',
+        a: 'Ibrahima Traoré y Ahmed Diabaté son socios empresariales, copropietarios y co-CEOs al frente de Sport World Africa, Kouankan IV SL (España) y Banajou Kounka Transport & Immobilier (Estados Unidos y Guinea).',
       },
       {
-        q: '¿Qué empresas dirige Ibrahima Traore como CEO?',
-        a: 'Ibrahima Traore dirige Sport World Africa (representación de futbolistas, identificación de talento y oportunidades en clubes europeos, especialmente en España) y Kouankan IV SL (inversión deportiva y empresarial).',
+        q: '¿Qué empresas codirigen Ibrahima Traoré y Ahmed Diabaté?',
+        a: 'Juntos lideran Banajou Kounka Transport & Immobilier (transporte, logística y promoción inmobiliaria entre EE. UU. y Guinea), Sport World Africa (representación futbolística en España) y Kouankan IV SL (inversión deportiva y comercial en España).',
       },
       {
-        q: '¿Cómo contactar con Ibrahima Traore para colaboraciones o inversión?',
-        a: 'Los clubes de fútbol, inversores y socios estratégicos pueden contactar directamente con Ibrahima Traore a través del portal oficial en https://ibrahimatraore.net/es/contact/.',
+        q: '¿Cómo contactar con Ibrahima Traoré y Ahmed Diabaté?',
+        a: 'Los socios, inversores, clubes de fútbol y operadores de transporte o inmobiliaria pueden contactar directamente en https://ibrahimatraore.net/es/contact/.',
       },
     ],
   };
@@ -235,19 +295,21 @@ export function StructuredData({ locale, dict, page }: StructuredDataProps) {
       '@type': 'WebSite',
       '@id': websiteId,
       url: siteUrl,
-      name: 'Ibrahima Traore',
+      name: 'Ibrahima Traoré & Ahmed Diabaté',
       alternateName: [
-        'Ibrahima Traore Official Website',
-        'Ibrahima Traoré',
-        'Ibrahima Traore — CEO of Sport World Africa & Kouankan IV SL',
+        'Ibrahima Traore & Ahmed Diabate Official Website',
+        'Banajou Kounka Transport & Immobilier',
+        'Sport World Africa · Kouankan IV SL',
       ],
       description: dict.meta.home.description,
       inLanguage: ['en', 'fr', 'es'],
-      publisher: { '@id': personId },
+      publisher: coFoundersRef,
     },
     sportWorldAfricaOrg,
     kouankanOrg,
-    personEntity,
+    banajouOrg,
+    ibrahimaEntity,
+    ahmedEntity,
     breadcrumbSchema,
     {
       '@type': pageType,
@@ -258,9 +320,9 @@ export function StructuredData({ locale, dict, page }: StructuredDataProps) {
       inLanguage: dict.htmlLang,
       isPartOf: { '@id': websiteId },
       breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
-      mainEntity: { '@id': personId },
-      primaryImageOfPage: { '@id': `${siteUrl}/#portrait-desk` },
-      about: [{ '@id': personId }, { '@id': swaId }, { '@id': kouankanId }],
+      mainEntity: coFoundersRef,
+      primaryImageOfPage: { '@id': `${siteUrl}/#portrait-ibrahima-desk` },
+      about: [...coFoundersRef, ...allCompaniesRef],
     },
   ];
 

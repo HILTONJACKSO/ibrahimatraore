@@ -17,6 +17,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     `${baseUrl}${SITE_CONFIG.portraits.heroDesk}`,
     `${baseUrl}${SITE_CONFIG.portraits.officeStanding}`,
     `${baseUrl}${SITE_CONFIG.portraits.leadership}`,
+    `${baseUrl}${SITE_CONFIG.portraits.ahmedHeroDesk}`,
+    `${baseUrl}${SITE_CONFIG.portraits.ahmedPortrait}`,
+    `${baseUrl}${SITE_CONFIG.contextImages.banajouTransportImmobilier}`,
   ];
 
   const entries: MetadataRoute.Sitemap = [];

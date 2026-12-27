@@ -4,6 +4,7 @@ import path from 'path';
 import nodemailer from 'nodemailer';
 
 const VALID_CATEGORIES = new Set([
+  'transport-real-estate',
   'football-representation',
   'sporting-investment',
   'business-partnership',
@@ -13,9 +14,11 @@ const VALID_CATEGORIES = new Set([
 ]);
 
 const CATEGORY_LABELS: Record<string, string> = {
+  'transport-real-estate':
+    'Transport & Real Estate (Banajou Kounka Transport & Immobilier)',
   'football-representation': 'Football representation (Sport World Africa)',
   'sporting-investment': 'Sporting investment (Kouankan IV SL)',
-  'business-partnership': 'Business partnership (Kouankan IV SL / Sport World Africa)',
+  'business-partnership': 'Business partnership (Group-wide Joint Venture)',
   'institutional-cooperation': 'Institutional cooperation',
   'media-enquiry': 'Media enquiry',
   'other-enquiry': 'Other enquiry',
@@ -146,8 +149,8 @@ export async function POST(request: NextRequest) {
     }`;
 
     const plainTextContent = [
-      'IBRAHIMA TRAORE — OFFICIAL WEBSITE ENQUIRY (ibrahimatraore.net)',
-      '===============================================================',
+      'IBRAHIMA TRAORÉ & AHMED DIABATÉ — OFFICIAL EXECUTIVE ENQUIRY (ibrahimatraore.net)',
+      '=================================================================================',
       `To:           ${recipientEmail}`,
       `Category:     ${CATEGORY_LABELS[category] || category}`,
       `Full Name:    ${fullName}`,
@@ -158,7 +161,7 @@ export async function POST(request: NextRequest) {
       `Submitted At: ${submittedAt}`,
       '',
       'Message:',
-      '---------------------------------------------------------------',
+      '---------------------------------------------------------------------------------',
       message,
     ].join('\n');
 
@@ -207,7 +210,7 @@ export async function POST(request: NextRequest) {
         },
         body: JSON.stringify({
           personalizations: [{ to: [{ email: recipientEmail }] }],
-          from: { email: fromEmail, name: 'Ibrahima Traore Website' },
+          from: { email: fromEmail, name: 'Ibrahima Traore & Ahmed Diabate Office' },
           reply_to: { email, name: fullName },
           subject,
           content: [{ type: 'text/plain', value: plainTextContent }],
@@ -273,7 +276,7 @@ export async function POST(request: NextRequest) {
       });
 
       await transporter.sendMail({
-        from: `"Ibrahima Traore Executive Website" <${fromEmail}>`,
+        from: `"Ibrahima Traore & Ahmed Diabate Executive Office" <${fromEmail}>`,
         to: recipientEmail,
         replyTo: email,
         subject,

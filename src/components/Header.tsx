@@ -57,7 +57,7 @@ export function Header({ locale, dict }: HeaderProps) {
       </a>
 
       <div className="container header-inner">
-        {/* Left: Forest-Green Signature Wordmark */}
+        {/* Left: Joint Executive Wordmark */}
         <Link
           href={getLocalizedPath(locale, 'home')}
           className="brand-link"
@@ -65,8 +65,9 @@ export function Header({ locale, dict }: HeaderProps) {
         >
           <SignatureLogo
             variant="forest"
-            className="brand-signature-svg"
-            ariaLabel="Ibrahima Traore"
+            compact
+            includeSelectableText={false}
+            ariaLabel={dict.a11y.homeSignatureLabel}
           />
         </Link>
 

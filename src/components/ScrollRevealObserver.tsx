@@ -59,6 +59,8 @@ export function ScrollRevealObserver() {
       '.contact-form-card',
       '.contact-layout > aside > div',
       '.two-panel-grid > figure',
+      '.dual-portrait-pair > figure',
+      '.ceo-dual-portrait-grid > figure',
     ].join(', ');
 
     const elements = Array.from(
@@ -78,7 +80,9 @@ export function ScrollRevealObserver() {
           parent.classList.contains('two-panel-grid') ||
           parent.classList.contains('partner-tracks-grid') ||
           parent.classList.contains('editorial-media-split') ||
-          parent.classList.contains('split-editorial'))
+          parent.classList.contains('split-editorial') ||
+          parent.classList.contains('dual-portrait-pair') ||
+          parent.classList.contains('ceo-dual-portrait-grid'))
       ) {
         const siblings = Array.from(parent.children);
         const idx = siblings.indexOf(el);

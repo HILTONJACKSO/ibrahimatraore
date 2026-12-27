@@ -72,21 +72,90 @@ export default async function CompaniesPage({
               </p>
             </div>
 
-            <aside aria-label={dict.profile.portraitCaption}>
-              <ExecutivePortraitCard
-                src={SITE_CONFIG.portraits.leadership}
-                alt={`${dict.profile.portraitCaption} — ${c.title}`}
-                caption={dict.profile.portraitCaption}
-                subcaption={c.registrationBadge}
-                aspectRatio="4 / 4.4"
-              />
+            <aside aria-label={`${dict.profile.portraitCaption} · ${dict.profile.founderTwoCaption}`}>
+              <div className="dual-portrait-pair">
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.leadership}
+                  alt={`${dict.profile.portraitCaption} — ${c.title}`}
+                  caption={dict.profile.portraitCaption}
+                  aspectRatio="4 / 4.4"
+                />
+                <ExecutivePortraitCard
+                  src={SITE_CONFIG.portraits.ahmedPortrait}
+                  alt={`${dict.profile.founderTwoCaption} — ${c.title}`}
+                  caption={dict.profile.founderTwoCaption}
+                  aspectRatio="4 / 4.4"
+                />
+              </div>
             </aside>
           </div>
         </div>
       </section>
 
-      {/* COMPANY 1: SPORT WORLD AFRICA */}
-      <section id="sport-world-africa" className="section section-sage">
+      {/* COMPANY 1: BANAJOU KOUNKA TRANSPORT & IMMOBILIER */}
+      <section id="banajou-kounka" className="section section-sage">
+        <div className="container">
+          <div className="editorial-media-split" style={{ marginBottom: '3rem' }}>
+            <div>
+              <span className="eyebrow">{c.banajou.label}</span>
+              <h2
+                className="section-heading"
+                style={{ color: 'var(--color-primary)', marginBottom: '0.5rem' }}
+              >
+                {c.banajou.name}
+              </h2>
+              <p className="panel-category" style={{ marginBottom: '1.25rem' }}>
+                {c.banajou.category}
+              </p>
+              <h3 className="card-heading" style={{ marginBottom: '1rem' }}>
+                {c.banajou.heading}
+              </h3>
+              <p className="body-copy">{c.banajou.copy}</p>
+            </div>
+
+            <div className="editorial-media-col-wide">
+              <ExecutivePortraitCard
+                src={SITE_CONFIG.contextImages.banajouTransportImmobilier}
+                alt={`${c.banajou.name} — ${c.banajou.heading}`}
+                caption={c.banajou.name}
+                subcaption={c.banajou.category}
+                aspectRatio="16 / 10"
+              />
+            </div>
+          </div>
+
+          <div className="three-column-grid" style={{ marginTop: 0 }}>
+            {c.banajou.blocks.map((block, idx) => (
+              <article key={block.title} className="editorial-panel">
+                <div>
+                  <span className="panel-category">0{idx + 1}</span>
+                  <h4 className="card-heading" style={{ marginBottom: '0.75rem' }}>
+                    {block.title}
+                  </h4>
+                  <p className="body-copy">{block.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div style={{ marginTop: '2.75rem' }}>
+            <Link
+              href={getLocalizedPath(
+                lang,
+                'contact',
+                `category=${c.banajou.categoryParam}`
+              )}
+              className="btn btn-primary"
+            >
+              <span>{c.banajou.action}</span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* COMPANY 2: SPORT WORLD AFRICA */}
+      <section id="sport-world-africa" className="section section-ivory">
         <div className="container">
           <div className="editorial-media-split" style={{ marginBottom: '3rem' }}>
             <div>
@@ -147,8 +216,8 @@ export default async function CompaniesPage({
         </div>
       </section>
 
-      {/* COMPANY 2: KOUANKAN IV SL */}
-      <section id="kouankan-iv-sl" className="section section-ivory">
+      {/* COMPANY 3: KOUANKAN IV SL */}
+      <section id="kouankan-iv-sl" className="section section-sage">
         <div className="container">
           <div className="editorial-media-split" style={{ marginBottom: '3rem' }}>
             <div>
